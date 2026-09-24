@@ -8,6 +8,9 @@
 
   var DESKTOP = window.matchMedia('(min-width: 64em)');
   var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)');
+  // i18n.js runs first (script order) and always defines this, but fall back
+  // to the raw key so a load-order change never breaks the page outright.
+  var t = (window.KominiI18n && window.KominiI18n.t) || function (key) { return key; };
 
   /* ------------------------------------------------------------------ */
   /* 1. Header — add a shadow once the page has scrolled off the top.    */
@@ -79,7 +82,7 @@
 
       drawer.classList.add('is-open');
       toggle.setAttribute('aria-expanded', 'true');
-      toggle.setAttribute('aria-label', 'Close menu');
+      toggle.setAttribute('aria-label', t('nav.closeMenu'));
 
       var first = focusables()[0];
       if (first) first.focus({ preventScroll: true });
@@ -92,7 +95,7 @@
       drawer.classList.remove('is-open');
       backdrop.classList.remove('is-visible');
       toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-label', 'Open menu');
+      toggle.setAttribute('aria-label', t('nav.openMenu'));
 
       // Keep the backdrop in the DOM until its fade-out finishes.
       window.clearTimeout(backdropTimer);
@@ -143,7 +146,7 @@
     function render() {
       root.style.setProperty('--pos', pos + '%');
       handle.setAttribute('aria-valuenow', String(Math.round(pos)));
-      handle.setAttribute('aria-valuetext', Math.round(pos) + '% revealed');
+      handle.setAttribute('aria-valuetext', t('compare.valuetext').replace('{n}', Math.round(pos)));
     }
 
     function setFromX(clientX) {
@@ -276,7 +279,7 @@
 
       // Honeypot: a real visitor never sees this field, so anything in it is a bot.
       var hp = document.getElementById('f-company');
-      if (hp && hp.value) { note.textContent = 'Thank you — your enquiry has been received.'; return; }
+      if (hp && hp.value) { note.textContent = t('contact.honeypotThanks'); return; }
 
       var firstBad = null;
       fields.forEach(function (field) {
@@ -288,7 +291,7 @@
       });
 
       if (firstBad) {
-        note.textContent = 'Please check the highlighted fields.';
+        note.textContent = t('contact.checkFields');
         firstBad.focus();
         return;
       }
@@ -297,11 +300,11 @@
       var email   = document.getElementById('f-email').value.trim();
       var message = document.getElementById('f-message').value.trim();
 
-      var subject = encodeURIComponent('Project enquiry from ' + name);
-      var body    = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+      var subject = encodeURIComponent(t('contact.mailSubject').replace('{name}', name));
+      var body    = encodeURIComponent(t('contact.mailBodyName') + ' ' + name + '\n' + t('contact.mailBodyEmail') + ' ' + email + '\n\n' + message);
 
       window.location.href = 'mailto:komini.construction@gmail.com?subject=' + subject + '&body=' + body;
-      note.textContent = 'Your email app should open now. Thank you.';
+      note.textContent = t('contact.mailOpened');
     });
   })();
 })();

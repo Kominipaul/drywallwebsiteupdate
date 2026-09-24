@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="el">
 <head>
   <meta charset="UTF-8" />
   <!-- viewport-fit=cover + CSS env() insets keep content clear of iOS notches/home bar -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="Komini Construction creates durable drywall interiors, ceilings and custom finishes across Messinia and the Peloponnese." />
+  <meta name="description" content="Η Komini Construction δημιουργεί ανθεκτικά εσωτερικά από γυψοσανίδα, οροφές και εξειδικευμένες κατασκευές σε όλη τη Μεσσηνία και την Πελοπόννησο." />
   <meta name="theme-color" content="#1b1e1a" />
-  <title>Komini Construction | Drywall &amp; Interior Finishes</title>
+  <title>Komini Construction | Γυψοσανίδες &amp; Εσωτερικές Διαμορφώσεις</title>
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Komini Construction | Drywall &amp; Interior Finishes" />
-  <meta property="og:description" content="Precise drywall craftsmanship for homes, businesses and public spaces across Messinia and the Peloponnese." />
+  <meta property="og:title" content="Komini Construction | Γυψοσανίδες &amp; Εσωτερικές Διαμορφώσεις" />
+  <meta property="og:description" content="Η Komini Construction δημιουργεί ανθεκτικά εσωτερικά από γυψοσανίδα, οροφές και εξειδικευμένες κατασκευές σε όλη τη Μεσσηνία και την Πελοπόννησο." />
   <meta property="og:image" content="assets/img/hero-1280.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -31,25 +31,29 @@
 </head>
 <body>
   <!-- Keyboard users can jump the nav; visible only on focus -->
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="skip.link">Μετάβαση στο περιεχόμενο</a>
 
   <header class="site-header" id="site-header">
-    <a class="brand" href="#home" aria-label="Komini Construction — home">
+    <a class="brand" href="#home" data-i18n-attr="aria-label:brand.ariaHome" aria-label="Komini Construction — αρχική">
       <span class="brand-mark" aria-hidden="true">K</span>
       <span class="brand-text">KOMINI <small>CONSTRUCTION</small></span>
     </a>
 
     <!-- 44x44 minimum hit area; label swaps with state for screen readers -->
-    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:nav.openMenu" aria-label="Άνοιγμα μενού">
       <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-      <span class="menu-label" aria-hidden="true">Menu</span>
+      <span class="menu-label" aria-hidden="true" data-i18n="nav.menuLabel">Μενού</span>
     </button>
 
     <nav id="site-nav" class="site-nav" aria-label="Primary">
-      <a href="#services">Services</a>
-      <a href="#work">Projects</a>
-      <a href="#about">About</a>
-      <a class="nav-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+      <a href="#services" data-i18n="nav.services">Υπηρεσίες</a>
+      <a href="#work" data-i18n="nav.projects">Έργα</a>
+      <a href="#about" data-i18n="nav.about">Σχετικά</a>
+      <a class="nav-cta" href="#contact"><span data-i18n="nav.cta">Ξεκινήστε ένα έργο</span> <span aria-hidden="true">↗</span></a>
+
+      <div class="lang-switch">
+        <select id="lang-select" data-i18n-attr="aria-label:lang.label" aria-label="Γλώσσα"></select>
+      </div>
     </nav>
   </header>
 
@@ -65,47 +69,47 @@
           <img src="assets/img/hero-960.jpg" sizes="(min-width: 64em) 52vw, 100vw"
             srcset="assets/img/hero-640.jpg 640w, assets/img/hero-960.jpg 960w, assets/img/hero-1280.jpg 1280w, assets/img/hero-1600.jpg 1600w"
             width="1600" height="1200" fetchpriority="high" decoding="async"
-            alt="A finished interior with a smooth suspended ceiling and recessed lighting" />
+            data-i18n-attr="alt:hero.imgAlt" alt="Ολοκληρωμένος εσωτερικός χώρος με λεία κρεμαστή οροφή και χωνευτό φωτισμό" />
         </picture>
       </div>
 
       <div class="hero-copy" data-reveal>
-        <p class="eyebrow hero-eyebrow">Drywall / ceilings / interiors <span>Since 1996</span></p>
-        <h1>Spaces built<br /><em>to last.</em></h1>
-        <p class="hero-intro">Precise drywall craftsmanship for homes, businesses and public spaces across Messinia and the Peloponnese.</p>
-        <a class="button button-light" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow hero-eyebrow"><span data-i18n="hero.eyebrow">Γυψοσανίδα / οροφές / εσωτερικά</span> <span data-i18n="hero.since">Από το 1996</span></p>
+        <h1 data-i18n="hero.title">Χώροι φτιαγμένοι<br /><em>να αντέχουν.</em></h1>
+        <p class="hero-intro" data-i18n="hero.intro">Ακριβής κατασκευή από γυψοσανίδα για κατοικίες, επιχειρήσεις και δημόσιους χώρους σε όλη τη Μεσσηνία και την Πελοπόννησο.</p>
+        <a class="button button-light" href="#work"><span data-i18n="hero.cta">Δείτε τα έργα μας</span> <span aria-hidden="true">↓</span></a>
       </div>
 
-      <p class="hero-note"><span aria-hidden="true">01</span> Built with care. Finished with purpose.</p>
+      <p class="hero-note"><span aria-hidden="true">01</span> <span data-i18n="hero.note">Χτισμένο με φροντίδα. Ολοκληρωμένο με σκοπό.</span></p>
     </section>
 
     <section id="services" class="services section">
       <div class="section-heading" data-reveal>
-        <p class="eyebrow">What we do</p>
-        <h2>One team.<br /><em>Every layer.</em></h2>
+        <p class="eyebrow" data-i18n="services.eyebrow">Τι κάνουμε</p>
+        <h2 data-i18n="services.title">Μία ομάδα.<br /><em>Κάθε στρώση.</em></h2>
       </div>
       <div class="service-list">
         <article class="service" data-reveal>
           <span class="service-number">01</span>
           <div class="service-body">
-            <h3>Drywall systems</h3>
-            <p>Partitions, wall linings and acoustic solutions installed cleanly and built for everyday use.</p>
+            <h3 data-i18n="services.s1.title">Συστήματα γυψοσανίδας</h3>
+            <p data-i18n="services.s1.body">Χωρίσματα, επενδύσεις τοίχων και ηχομονωτικές λύσεις με καθαρή τοποθέτηση και αντοχή στην καθημερινή χρήση.</p>
           </div>
           <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
         <article class="service" data-reveal>
           <span class="service-number">02</span>
           <div class="service-body">
-            <h3>Ceilings &amp; details</h3>
-            <p>Suspended ceilings, curves and custom forms that make the architecture feel intentional.</p>
+            <h3 data-i18n="services.s2.title">Οροφές &amp; λεπτομέρειες</h3>
+            <p data-i18n="services.s2.body">Κρεμαστές οροφές, καμπύλες και ειδικές κατασκευές που κάνουν την αρχιτεκτονική να δείχνει σκόπιμη.</p>
           </div>
           <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
         <article class="service" data-reveal>
           <span class="service-number">03</span>
           <div class="service-body">
-            <h3>Renovation work</h3>
-            <p>Reliable interior upgrades for residences, retail spaces, banks, offices and public buildings.</p>
+            <h3 data-i18n="services.s3.title">Ανακαινίσεις</h3>
+            <p data-i18n="services.s3.body">Αξιόπιστες αναβαθμίσεις εσωτερικών χώρων για κατοικίες, καταστήματα, τράπεζες, γραφεία και δημόσια κτίρια.</p>
           </div>
           <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
@@ -115,10 +119,10 @@
     <section id="work" class="work section">
       <div class="work-top">
         <div class="section-heading" data-reveal>
-          <p class="eyebrow">Selected projects</p>
-          <h2>Work that<br /><em>speaks quietly.</em></h2>
+          <p class="eyebrow" data-i18n="work.eyebrow">Επιλεγμένα έργα</p>
+          <h2 data-i18n="work.title">Έργα που<br /><em>μιλούν σιωπηλά.</em></h2>
         </div>
-        <p class="work-lede" data-reveal>From a single room to a complete commercial interior, the standard stays the same: considered details, honest materials and a finish that holds up.</p>
+        <p class="work-lede" data-reveal data-i18n="work.lede">Από ένα μόνο δωμάτιο έως ένα ολοκληρωμένο εμπορικό εσωτερικό, το πρότυπο παραμένει το ίδιο: μελετημένες λεπτομέρειες, ειλικρινή υλικά και φινίρισμα που αντέχει στον χρόνο.</p>
       </div>
 
       <!-- Responsive grid: 1 col mobile → 2 cols ≥576px → 4 cols ≥1024px. No horizontal scroll at any width. -->
@@ -130,11 +134,11 @@
             <img src="assets/img/project-bank-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
               srcset="assets/img/project-bank-400.jpg 400w, assets/img/project-bank-600.jpg 600w, assets/img/project-bank-900.jpg 900w, assets/img/project-bank-1200.jpg 1200w"
               width="1200" height="960" loading="lazy" decoding="async"
-              alt="Drywall renovation inside the National Bank branch in Kalamata" />
+              data-i18n-attr="alt:work.bank.alt" alt="Ανακαίνιση με γυψοσανίδα στο κατάστημα της Εθνικής Τράπεζας στην Καλαμάτα" />
           </picture>
           <div class="project-meta">
-            <span>Commercial / Kalamata</span>
-            <h3>National Bank</h3>
+            <span data-i18n="work.bank.meta">Εμπορικό / Καλαμάτα</span>
+            <h3 data-i18n="work.bank.title">Εθνική Τράπεζα</h3>
           </div>
         </li>
         <li class="project-card" data-reveal>
@@ -144,11 +148,11 @@
             <img src="assets/img/project-villa-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
               srcset="assets/img/project-villa-400.jpg 400w, assets/img/project-villa-600.jpg 600w, assets/img/project-villa-900.jpg 900w, assets/img/project-villa-1200.jpg 1200w"
               width="1200" height="960" loading="lazy" decoding="async"
-              alt="Custom curved drywall detailing at Oval Villa" />
+              data-i18n-attr="alt:work.villa.alt" alt="Ειδική καμπυλωτή διακόσμηση γυψοσανίδας στην Oval Villa" />
           </picture>
           <div class="project-meta">
-            <span>Residential / Messinia</span>
-            <h3>Oval Villa</h3>
+            <span data-i18n="work.villa.meta">Οικιστικό / Μεσσηνία</span>
+            <h3 data-i18n="work.villa.title">Oval Villa</h3>
           </div>
         </li>
         <li class="project-card" data-reveal>
@@ -158,11 +162,11 @@
             <img src="assets/img/project-office-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
               srcset="assets/img/project-office-400.jpg 400w, assets/img/project-office-600.jpg 600w, assets/img/project-office-900.jpg 900w, assets/img/project-office-1200.jpg 1200w"
               width="1200" height="960" loading="lazy" decoding="async"
-              alt="Clean interior finish in a doctor's consulting office" />
+              data-i18n-attr="alt:work.office.alt" alt="Καθαρό εσωτερικό φινίρισμα σε ιατρείο" />
           </picture>
           <div class="project-meta">
-            <span>Professional / Peloponnese</span>
-            <h3>Doctor's office</h3>
+            <span data-i18n="work.office.meta">Επαγγελματικό / Πελοπόννησος</span>
+            <h3 data-i18n="work.office.title">Ιατρείο</h3>
           </div>
         </li>
         <li class="project-card" data-reveal>
@@ -172,11 +176,11 @@
             <img src="assets/img/project-koroni-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
               srcset="assets/img/project-koroni-400.jpg 400w, assets/img/project-koroni-600.jpg 600w, assets/img/project-koroni-900.jpg 900w, assets/img/project-koroni-1200.jpg 1200w"
               width="1200" height="960" loading="lazy" decoding="async"
-              alt="Completed interior construction project in Koroni" />
+              data-i18n-attr="alt:work.koroni.alt" alt="Ολοκληρωμένο έργο εσωτερικής κατασκευής στην Κορώνη" />
           </picture>
           <div class="project-meta">
-            <span>Custom work / Koroni</span>
-            <h3>Made for living</h3>
+            <span data-i18n="work.koroni.meta">Ειδική κατασκευή / Κορώνη</span>
+            <h3 data-i18n="work.koroni.title">Φτιαγμένο για να ζεις</h3>
           </div>
         </li>
       </ul>
@@ -184,9 +188,9 @@
 
     <section class="comparison section" aria-labelledby="compare-title">
       <div class="comparison-copy" data-reveal>
-        <p class="eyebrow">The difference is in the detail</p>
-        <h2 id="compare-title">Before meets<br /><em>after.</em></h2>
-        <p class="comparison-lede">Good drywall work changes how a room feels. Drag the handle — or use the arrow keys — to see the transformation.</p>
+        <p class="eyebrow" data-i18n="compare.eyebrow">Η διαφορά είναι στη λεπτομέρεια</p>
+        <h2 id="compare-title" data-i18n="compare.title">Πριν και<br /><em>μετά.</em></h2>
+        <p class="comparison-lede" data-i18n="compare.lede">Η καλή δουλειά γυψοσανίδας αλλάζει το πώς νιώθεις έναν χώρο. Σύρετε τη λαβή — ή χρησιμοποιήστε τα βέλη — για να δείτε τη μεταμόρφωση.</p>
       </div>
 
       <!-- Real <img> elements (not CSS backgrounds) so EXIF orientation, lazy-loading and alt text all apply.
@@ -195,19 +199,19 @@
         <img class="compare-img" src="assets/img/compare-before-960.jpg"
           srcset="assets/img/compare-before-640.jpg 640w, assets/img/compare-before-960.jpg 960w, assets/img/compare-before-1280.jpg 1280w"
           sizes="(min-width: 64em) 60vw, 100vw" width="1280" height="960" loading="lazy" decoding="async"
-          alt="Before: a bare stone shell with an exposed timber roof structure" />
+          data-i18n-attr="alt:compare.beforeAlt" alt="Πριν: ένα γυμνό πέτρινο κέλυφος με εμφανή ξύλινη στέγη" />
         <div class="compare-after" id="compare-after">
           <img class="compare-img" src="assets/img/compare-after-960.jpg"
             srcset="assets/img/compare-after-640.jpg 640w, assets/img/compare-after-960.jpg 960w, assets/img/compare-after-1280.jpg 1280w"
             sizes="(min-width: 64em) 60vw, 100vw" width="1280" height="960" loading="lazy" decoding="async"
-            alt="After: the same space with a finished suspended ceiling and recessed lighting" />
+            data-i18n-attr="alt:compare.afterAlt" alt="Μετά: ο ίδιος χώρος με ολοκληρωμένη κρεμαστή οροφή και χωνευτό φωτισμό" />
         </div>
         <button class="compare-handle" id="compare-handle" type="button"
-          role="slider" aria-label="Reveal the after photo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% revealed">
+          role="slider" data-i18n-attr="aria-label:compare.handleAria" aria-label="Αποκαλύψτε τη φωτογραφία μετά" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% αποκαλύφθηκε">
           <span aria-hidden="true">↔</span>
         </button>
-        <span class="compare-label label-before" aria-hidden="true">Before</span>
-        <span class="compare-label label-after" aria-hidden="true">After</span>
+        <span class="compare-label label-before" aria-hidden="true" data-i18n="compare.labelBefore">Πριν</span>
+        <span class="compare-label label-after" aria-hidden="true" data-i18n="compare.labelAfter">Μετά</span>
       </div>
     </section>
 
@@ -215,78 +219,79 @@
       <div class="about-intro">
         <div class="about-stamp" data-reveal>
           <strong>29+</strong>
-          <small>years<br />of craft</small>
+          <small data-i18n="about.stampLabel">χρόνια<br />τέχνης</small>
         </div>
         <div class="section-heading" data-reveal>
-          <p class="eyebrow">The people behind the walls</p>
-          <h2>Crafted in<br /><em>Messinia.</em></h2>
+          <p class="eyebrow" data-i18n="about.eyebrow">Οι άνθρωποι πίσω από τους τοίχους</p>
+          <h2 data-i18n="about.title">Φτιαγμένο στη<br /><em>Μεσσηνία.</em></h2>
         </div>
       </div>
       <div class="about-copy" data-reveal>
-        <p>Komini Construction has been shaping interiors since 1996. We work with homeowners, businesses and public services to turn plans into durable, finished spaces.</p>
-        <p>Our projects include Alpha Bank, National Bank, Piraeus Bank, Kalamata Municipal Theatre, professional offices and villas throughout the Peloponnese.</p>
-        <a class="text-link" href="#contact">Talk to the team <span aria-hidden="true">↗</span></a>
+        <p data-i18n="about.p1">Η Komini Construction διαμορφώνει εσωτερικούς χώρους από το 1996. Συνεργαζόμαστε με ιδιοκτήτες σπιτιών, επιχειρήσεις και δημόσιες υπηρεσίες για να μετατρέψουμε τα σχέδια σε ανθεκτικούς, ολοκληρωμένους χώρους.</p>
+        <p data-i18n="about.p2">Στα έργα μας περιλαμβάνονται η Alpha Bank, η Εθνική Τράπεζα, η Τράπεζα Πειραιώς, το Δημοτικό Θέατρο Καλαμάτας, επαγγελματικά γραφεία και βίλες σε όλη την Πελοπόννησο.</p>
+        <a class="text-link" href="#contact"><span data-i18n="about.cta">Μιλήστε με την ομάδα</span> <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
     <section class="trust">
-      <p class="eyebrow">Built on trust</p>
+      <p class="eyebrow" data-i18n="trust.eyebrow">Χτισμένο πάνω στην εμπιστοσύνη</p>
       <dl class="trust-grid">
-        <div class="trust-item"><dt>29+</dt><dd>years of experience</dd></div>
-        <div class="trust-item"><dt>3</dt><dd>types of spaces</dd></div>
-        <div class="trust-item"><dt>100%</dt><dd>care in the finish</dd></div>
+        <div class="trust-item"><dt>29+</dt><dd data-i18n="trust.item1">χρόνια εμπειρίας</dd></div>
+        <div class="trust-item"><dt>3</dt><dd data-i18n="trust.item2">τύποι χώρων</dd></div>
+        <div class="trust-item"><dt>100%</dt><dd data-i18n="trust.item3">φροντίδα στο φινίρισμα</dd></div>
       </dl>
       <blockquote>
-        <p>“We bring the same care to every project, whether it is a family home or a public building.”</p>
+        <p data-i18n="trust.quote">«Δίνουμε την ίδια φροντίδα σε κάθε έργο, είτε πρόκειται για ένα οικογενειακό σπίτι είτε για ένα δημόσιο κτίριο.»</p>
         <cite>— Komini Construction</cite>
       </blockquote>
     </section>
 
     <section id="contact" class="contact section">
       <div class="contact-heading" data-reveal>
-        <p class="eyebrow">Let’s build something good</p>
-        <h2>Have a project<br /><em>in mind?</em></h2>
-        <p class="contact-lede">Tell us a little about it and we’ll get back to you.</p>
+        <p class="eyebrow" data-i18n="contact.eyebrow">Ας χτίσουμε κάτι καλό</p>
+        <h2 data-i18n="contact.title">Έχετε ένα έργο<br /><em>στο μυαλό σας;</em></h2>
+        <p class="contact-lede" data-i18n="contact.lede">Πείτε μας λίγα λόγια γι' αυτό και θα επικοινωνήσουμε μαζί σας.</p>
       </div>
 
       <form id="contact-form" class="contact-form" novalidate>
         <div class="field">
-          <label for="f-name">Name</label>
-          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
-          <p class="field-error" id="e-name" hidden>Please tell us your name.</p>
+          <label for="f-name" data-i18n="contact.labelName">Όνομα</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" data-i18n-attr="placeholder:contact.placeholderName" placeholder="Το όνομά σας" required />
+          <p class="field-error" id="e-name" hidden data-i18n="contact.errorName">Παρακαλούμε γράψτε το όνομά σας.</p>
         </div>
         <div class="field">
-          <label for="f-email">Email</label>
+          <label for="f-email" data-i18n="contact.labelEmail">Email</label>
           <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required />
-          <p class="field-error" id="e-email" hidden>Please enter a valid email address.</p>
+          <p class="field-error" id="e-email" hidden data-i18n="contact.errorEmail">Παρακαλούμε εισάγετε μια έγκυρη διεύθυνση email.</p>
         </div>
         <div class="field">
-          <label for="f-message">What are you building?</label>
-          <textarea id="f-message" name="message" rows="4" placeholder="A home, office, renovation..." required></textarea>
-          <p class="field-error" id="e-message" hidden>A sentence or two is plenty.</p>
+          <label for="f-message" data-i18n="contact.labelMessage">Τι κατασκευάζετε;</label>
+          <textarea id="f-message" name="message" rows="4" data-i18n-attr="placeholder:contact.placeholderMessage" placeholder="Ένα σπίτι, γραφείο, ανακαίνιση..." required></textarea>
+          <p class="field-error" id="e-message" hidden data-i18n="contact.errorMessage">Μία ή δύο προτάσεις είναι αρκετές.</p>
         </div>
 
         <!-- Honeypot: hidden from people, tempting to bots -->
         <div class="hp" aria-hidden="true"><label for="f-company">Company</label><input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off" /></div>
 
-        <button class="button button-dark" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
-        <p class="form-note" id="form-note" role="status" aria-live="polite">This opens your email app with the enquiry ready to send.</p>
+        <button class="button button-dark" type="submit"><span data-i18n="contact.submit">Αποστολή αιτήματος</span> <span aria-hidden="true">↗</span></button>
+        <p class="form-note" id="form-note" role="status" aria-live="polite" data-i18n="contact.formNote">Αυτό ανοίγει την εφαρμογή email σας με το αίτημα έτοιμο προς αποστολή.</p>
       </form>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand" href="#home" aria-label="Komini Construction — back to top">
+    <a class="brand" href="#home" data-i18n-attr="aria-label:brand.ariaTop" aria-label="Komini Construction — επιστροφή στην αρχή">
       <span class="brand-mark" aria-hidden="true">K</span>
       <span class="brand-text">KOMINI <small>CONSTRUCTION</small></span>
     </a>
     <div class="footer-info">
-      <p>Drywall and interior finishes<br />Messinia / Peloponnese / Greece</p>
-      <a href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+      <p data-i18n="footer.tagline">Γυψοσανίδα και εσωτερικές διαμορφώσεις<br />Μεσσηνία / Πελοπόννησος / Ελλάδα</p>
+      <a href="#contact"><span data-i18n="footer.cta">Ξεκινήστε μια συζήτηση</span> <span aria-hidden="true">↗</span></a>
     </div>
     <p class="copyright">© 2026 Komini Construction</p>
   </footer>
 
+  <script src="assets/js/i18n.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

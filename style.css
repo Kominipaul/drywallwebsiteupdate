@@ -358,6 +358,26 @@
   .site-nav .nav-cta { color: var(--acid); border-bottom-color: transparent; }
   .site-nav .nav-cta span { margin-left: .4rem; }
 
+  /* ---------- Language switcher — a native <select> reads and behaves
+     correctly everywhere for free, so no custom dropdown widget. ---------- */
+  .lang-switch { margin-top: .75rem; }
+  .lang-switch select {
+    width: 100%;
+    min-height: var(--tap);
+    padding: .5rem .75rem;
+    border: 1px solid rgb(255 255 255 / .3);
+    border-radius: var(--r);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: none;
+    cursor: pointer;
+  }
+  .lang-switch select option { color: var(--ink); }
+
   .nav-backdrop {
     position: fixed;
     inset: 0;
@@ -787,6 +807,14 @@
       padding-bottom: .3rem;
     }
     .site-nav .nav-cta span { color: var(--accent-ink); }
+
+    .lang-switch { margin-top: 0; }
+    .lang-switch select {
+      width: auto;
+      min-height: auto;
+      padding: .4rem .6rem;
+      border-color: var(--line);
+    }
 
     .hero {
       /* From 64em up the hero is two columns, so the headline no longer has the
