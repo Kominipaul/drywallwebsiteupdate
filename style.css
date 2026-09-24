@@ -506,6 +506,98 @@
     text-transform: uppercase;
   }
   .project-meta h3 { margin-top: .3rem; }
+  .work-more { margin-top: 2.5rem; }
+
+  /* ---------- Gallery page: category filter + lightbox ---------- */
+  /* This section's <h1> is the page's single top-level heading, but should
+     read at the same scale as every other section's h2, not the hero's
+     oversized display size. */
+  .gallery-intro h1 { font-size: var(--fs-h2); line-height: .98; letter-spacing: -.01em; }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2rem; }
+  .filter-btn {
+    min-height: var(--tap);
+    padding: .5rem 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+  }
+  .filter-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--acid); }
+
+  .gallery-item {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: grid;
+    place-items: center;
+    padding: var(--gutter);
+    background: rgb(12 14 11 / .92);
+  }
+  .lightbox[hidden] { display: none; }
+  .lightbox-dialog {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 64rem;
+  }
+  .lightbox-figure { min-width: 0; display: grid; justify-items: center; gap: .75rem; }
+  .lightbox-figure img {
+    max-width: 100%;
+    max-height: 78svh;
+    width: auto;
+    height: auto;
+    border-radius: var(--r);
+    object-fit: contain;
+  }
+  .lightbox-figure figcaption { color: var(--on-dark); font-size: var(--fs-sm); text-align: center; max-width: 60ch; }
+  .lightbox-counter { color: var(--on-dark-mute); font-size: var(--fs-xs); letter-spacing: .08em; text-transform: uppercase; }
+  .lightbox-close {
+    position: absolute;
+    top: -3.25rem;
+    right: 0;
+    display: grid;
+    place-items: center;
+    width: var(--tap);
+    height: var(--tap);
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--on-dark);
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+  .lightbox-nav {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: var(--tap);
+    height: var(--tap);
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--acid);
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
 
   /* ---------- Before / after comparison ---------- */
   .comparison { --em: var(--acid); --eyebrow: var(--acid); background: var(--ink); color: var(--on-dark); }
@@ -904,6 +996,8 @@
     .button:hover { filter: brightness(1.05); box-shadow: 0 10px 24px -14px rgb(0 0 0 / .6); }
     .menu-toggle:hover .menu-bars span { background: var(--accent-ink); }
     .site-footer a:not(.brand):hover { filter: brightness(1.12); }
+    .filter-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .lightbox-close:hover, .lightbox-nav:hover { filter: brightness(1.15); }
   }
 
   /* Drawer links get their hover from the dark palette instead. */
@@ -916,7 +1010,7 @@
 @layer utilities {
   /* Locks the page behind the drawer. JS pins the scroll offset in --scroll-y
      because iOS Safari ignores overflow:hidden on <body>. */
-  body.nav-open {
+  body.nav-open, body.lightbox-open {
     position: fixed;
     top: calc(var(--scroll-y, 0px) * -1);
     left: 0;

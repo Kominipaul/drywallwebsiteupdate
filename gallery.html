@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Όλα τα έργα της Komini Construction σε μία γκαλερί — γυψοσανίδες, οροφές και εσωτερικές διαμορφώσεις σε όλη τη Μεσσηνία και την Πελοπόννησο." />
+  <meta name="theme-color" content="#1b1e1a" />
+  <title>Γκαλερί Έργων | Komini Construction</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Γκαλερί Έργων | Komini Construction" />
+  <meta property="og:description" content="Όλα τα έργα της Komini Construction σε μία γκαλερί — γυψοσανίδες, οροφές και εσωτερικές διαμορφώσεις σε όλη τη Μεσσηνία και την Πελοπόννησο." />
+  <meta property="og:image" content="assets/img/project-bank-1200.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b1e1a'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='20' font-weight='700' fill='%23d7ef65' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/space-grotesk-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans-latin.woff2" crossorigin />
+  <link href="style.css" rel="stylesheet" />
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip.link">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="index.html" data-i18n-attr="aria-label:brand.ariaHome" aria-label="Komini Construction — αρχική">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-text">KOMINI <small>CONSTRUCTION</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:nav.openMenu" aria-label="Άνοιγμα μενού">
+      <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="menu-label" aria-hidden="true" data-i18n="nav.menuLabel">Μενού</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="index.html#services" data-i18n="nav.services">Υπηρεσίες</a>
+      <a href="index.html#work" data-i18n="nav.projects">Έργα</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Γκαλερί</a>
+      <a href="index.html#about" data-i18n="nav.about">Σχετικά</a>
+      <a class="nav-cta" href="index.html#contact"><span data-i18n="nav.cta">Ξεκινήστε ένα έργο</span> <span aria-hidden="true">↗</span></a>
+
+      <div class="lang-switch">
+        <select id="lang-select" data-i18n-attr="aria-label:lang.label" aria-label="Γλώσσα"></select>
+      </div>
+    </nav>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main id="main">
+    <section class="gallery-intro section">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow" data-i18n="gallery.eyebrow">Ολόκληρη η εικόνα</p>
+        <h1 data-i18n="gallery.title">Κάθε έργο.<br /><em>Σε ένα μέρος.</em></h1>
+      </div>
+      <p class="work-lede" data-reveal data-i18n="gallery.lede">Περιηγηθείτε σε όλα τα έργα μας — φιλτράρετε ανά τύπο χώρου ή πατήστε σε μια φωτογραφία για μεγέθυνση.</p>
+
+      <div class="filter-bar" role="group" data-i18n-attr="aria-label:filter.groupLabel" aria-label="Φιλτράρισμα ανά κατηγορία" data-reveal>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="filter.all">Όλα</button>
+        <button type="button" class="filter-btn" data-filter="commercial" aria-pressed="false" data-i18n="filter.commercial">Εμπορικό</button>
+        <button type="button" class="filter-btn" data-filter="residential" aria-pressed="false" data-i18n="filter.residential">Οικιστικό</button>
+        <button type="button" class="filter-btn" data-filter="professional" aria-pressed="false" data-i18n="filter.professional">Επαγγελματικό</button>
+        <button type="button" class="filter-btn" data-filter="custom" aria-pressed="false" data-i18n="filter.custom">Ειδικές κατασκευές</button>
+      </div>
+
+      <ul class="project-grid gallery-grid" role="list">
+        <li class="project-card" data-category="commercial" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/project-bank-1200.jpg" data-caption-key="work.bank.title">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-bank-400.webp 400w, assets/img/project-bank-600.webp 600w, assets/img/project-bank-900.webp 900w, assets/img/project-bank-1200.webp 1200w" />
+              <img src="assets/img/project-bank-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-bank-400.jpg 400w, assets/img/project-bank-600.jpg 600w, assets/img/project-bank-900.jpg 900w, assets/img/project-bank-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:work.bank.alt" alt="Ανακαίνιση με γυψοσανίδα στο κατάστημα της Εθνικής Τράπεζας στην Καλαμάτα" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="work.bank.meta">Εμπορικό / Καλαμάτα</span>
+            <h3 data-i18n="work.bank.title">Εθνική Τράπεζα</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="commercial" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/alpha-bank-nafplio-1-1200.jpg" data-caption-key="gallery.alphaBank1">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/alpha-bank-nafplio-1-400.webp 400w, assets/img/alpha-bank-nafplio-1-800.webp 800w, assets/img/alpha-bank-nafplio-1-1200.webp 1200w" />
+              <img src="assets/img/alpha-bank-nafplio-1-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/alpha-bank-nafplio-1-400.jpg 400w, assets/img/alpha-bank-nafplio-1-800.jpg 800w, assets/img/alpha-bank-nafplio-1-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.alphaBank1" alt="Alpha Bank, Ναύπλιο — τοποθέτηση οροφής" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.commercial">Εμπορικό</span>
+            <h3 data-i18n="gallery.alphaBank1">Alpha Bank, Ναύπλιο — τοποθέτηση οροφής</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="commercial" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/alpha-bank-nafplio-2-1200.jpg" data-caption-key="gallery.alphaBank2">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/alpha-bank-nafplio-2-400.webp 400w, assets/img/alpha-bank-nafplio-2-800.webp 800w, assets/img/alpha-bank-nafplio-2-1200.webp 1200w" />
+              <img src="assets/img/alpha-bank-nafplio-2-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/alpha-bank-nafplio-2-400.jpg 400w, assets/img/alpha-bank-nafplio-2-800.jpg 800w, assets/img/alpha-bank-nafplio-2-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.alphaBank2" alt="Alpha Bank, Ναύπλιο — πλέγμα οροφής και φωτισμός" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.commercial">Εμπορικό</span>
+            <h3 data-i18n="gallery.alphaBank2">Alpha Bank, Ναύπλιο — πλέγμα οροφής και φωτισμός</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="commercial" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/retail-store-counter-1200.jpg" data-caption-key="gallery.retail">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/retail-store-counter-400.webp 400w, assets/img/retail-store-counter-800.webp 800w, assets/img/retail-store-counter-1200.webp 1200w" />
+              <img src="assets/img/retail-store-counter-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/retail-store-counter-400.jpg 400w, assets/img/retail-store-counter-800.jpg 800w, assets/img/retail-store-counter-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.retail" alt="Πάγκος υποδοχής από γυψοσανίδα σε κατάστημα" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.commercial">Εμπορικό</span>
+            <h3 data-i18n="gallery.retail">Πάγκος υποδοχής από γυψοσανίδα σε κατάστημα</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/project-villa-1200.jpg" data-caption-key="work.villa.title">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-villa-400.webp 400w, assets/img/project-villa-600.webp 600w, assets/img/project-villa-900.webp 900w, assets/img/project-villa-1200.webp 1200w" />
+              <img src="assets/img/project-villa-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-villa-400.jpg 400w, assets/img/project-villa-600.jpg 600w, assets/img/project-villa-900.jpg 900w, assets/img/project-villa-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:work.villa.alt" alt="Ειδική καμπυλωτή διακόσμηση γυψοσανίδας στην Oval Villa" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="work.villa.meta">Οικιστικό / Μεσσηνία</span>
+            <h3 data-i18n="work.villa.title">Oval Villa</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-kalamata-exterior-2-1600.jpg" data-caption-key="gallery.villaKalamataExterior2">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-exterior-2-400.webp 400w, assets/img/villa-kalamata-exterior-2-800.webp 800w, assets/img/villa-kalamata-exterior-2-1200.webp 1200w, assets/img/villa-kalamata-exterior-2-1600.webp 1600w" />
+              <img src="assets/img/villa-kalamata-exterior-2-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-exterior-2-400.jpg 400w, assets/img/villa-kalamata-exterior-2-800.jpg 800w, assets/img/villa-kalamata-exterior-2-1200.jpg 1200w, assets/img/villa-kalamata-exterior-2-1600.jpg 1600w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaKalamataExterior2" alt="Βίλα, Καλαμάτα — ολοκληρωμένη εξωτερική όψη" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaKalamataExterior2">Βίλα, Καλαμάτα — ολοκληρωμένη εξωτερική όψη</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-kalamata-exterior-1-1200.jpg" data-caption-key="gallery.villaKalamataExterior1">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-exterior-1-400.webp 400w, assets/img/villa-kalamata-exterior-1-800.webp 800w, assets/img/villa-kalamata-exterior-1-1200.webp 1200w" />
+              <img src="assets/img/villa-kalamata-exterior-1-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-exterior-1-400.jpg 400w, assets/img/villa-kalamata-exterior-1-800.jpg 800w, assets/img/villa-kalamata-exterior-1-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaKalamataExterior1" alt="Βίλα, Καλαμάτα — εξωτερικό επίχρισμα" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaKalamataExterior1">Βίλα, Καλαμάτα — εξωτερικό επίχρισμα</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-kalamata-shell-1200.jpg" data-caption-key="gallery.villaKalamataShell">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-shell-400.webp 400w, assets/img/villa-kalamata-shell-800.webp 800w, assets/img/villa-kalamata-shell-1200.webp 1200w" />
+              <img src="assets/img/villa-kalamata-shell-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-shell-400.jpg 400w, assets/img/villa-kalamata-shell-800.jpg 800w, assets/img/villa-kalamata-shell-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaKalamataShell" alt="Βίλα, Καλαμάτα — εξωτερική επένδυση κατά την επέκταση" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaKalamataShell">Βίλα, Καλαμάτα — εξωτερική επένδυση κατά την επέκταση</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-kalamata-ceiling-1200.jpg" data-caption-key="gallery.villaKalamataCeiling">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-ceiling-400.webp 400w, assets/img/villa-kalamata-ceiling-800.webp 800w, assets/img/villa-kalamata-ceiling-1200.webp 1200w" />
+              <img src="assets/img/villa-kalamata-ceiling-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-kalamata-ceiling-400.jpg 400w, assets/img/villa-kalamata-ceiling-800.jpg 800w, assets/img/villa-kalamata-ceiling-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaKalamataCeiling" alt="Βίλα, Καλαμάτα — χωνευτός φωτισμός οροφής" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaKalamataCeiling">Βίλα, Καλαμάτα — χωνευτός φωτισμός οροφής</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-interior-ceiling-1-1200.jpg" data-caption-key="gallery.villaInterior1">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-1-400.webp 400w, assets/img/villa-interior-ceiling-1-800.webp 800w, assets/img/villa-interior-ceiling-1-1200.webp 1200w" />
+              <img src="assets/img/villa-interior-ceiling-1-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-1-400.jpg 400w, assets/img/villa-interior-ceiling-1-800.jpg 800w, assets/img/villa-interior-ceiling-1-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaInterior1" alt="Βίλα — ολοκληρωμένη οροφή με θέα στη θάλασσα" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaInterior1">Βίλα — ολοκληρωμένη οροφή με θέα στη θάλασσα</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-interior-ceiling-2-1200.jpg" data-caption-key="gallery.villaInterior2">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-2-400.webp 400w, assets/img/villa-interior-ceiling-2-800.webp 800w, assets/img/villa-interior-ceiling-2-1200.webp 1200w" />
+              <img src="assets/img/villa-interior-ceiling-2-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-2-400.jpg 400w, assets/img/villa-interior-ceiling-2-800.jpg 800w, assets/img/villa-interior-ceiling-2-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaInterior2" alt="Βίλα — εντοιχισμένη αποθηκευτική εσοχή" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaInterior2">Βίλα — εντοιχισμένη αποθηκευτική εσοχή</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-interior-ceiling-3-1200.jpg" data-caption-key="gallery.villaInterior3">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-3-400.webp 400w, assets/img/villa-interior-ceiling-3-800.webp 800w, assets/img/villa-interior-ceiling-3-1200.webp 1200w" />
+              <img src="assets/img/villa-interior-ceiling-3-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-3-400.jpg 400w, assets/img/villa-interior-ceiling-3-800.jpg 800w, assets/img/villa-interior-ceiling-3-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaInterior3" alt="Βίλα — περίβλημα τζακιού από γυψοσανίδα" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaInterior3">Βίλα — περίβλημα τζακιού από γυψοσανίδα</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-interior-ceiling-4-1200.jpg" data-caption-key="gallery.villaInterior4">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-4-400.webp 400w, assets/img/villa-interior-ceiling-4-800.webp 800w, assets/img/villa-interior-ceiling-4-1200.webp 1200w" />
+              <img src="assets/img/villa-interior-ceiling-4-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-ceiling-4-400.jpg 400w, assets/img/villa-interior-ceiling-4-800.jpg 800w, assets/img/villa-interior-ceiling-4-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaInterior4" alt="Βίλα — σκελετός οροφής κουζίνας" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaInterior4">Βίλα — σκελετός οροφής κουζίνας</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/villa-interior-kitchen-1200.jpg" data-caption-key="gallery.villaKitchen">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-kitchen-400.webp 400w, assets/img/villa-interior-kitchen-800.webp 800w, assets/img/villa-interior-kitchen-1200.webp 1200w" />
+              <img src="assets/img/villa-interior-kitchen-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/villa-interior-kitchen-400.jpg 400w, assets/img/villa-interior-kitchen-800.jpg 800w, assets/img/villa-interior-kitchen-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.villaKitchen" alt="Βίλα — εντοιχισμένοι πάγκοι και ράφια κουζίνας" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.villaKitchen">Βίλα — εντοιχισμένοι πάγκοι και ράφια κουζίνας</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="residential" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/bathroom-drywall-1200.jpg" data-caption-key="gallery.bathroom">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/bathroom-drywall-400.webp 400w, assets/img/bathroom-drywall-800.webp 800w, assets/img/bathroom-drywall-1200.webp 1200w" />
+              <img src="assets/img/bathroom-drywall-800.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/bathroom-drywall-400.jpg 400w, assets/img/bathroom-drywall-800.jpg 800w, assets/img/bathroom-drywall-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:gallery.bathroom" alt="Υδατοστεγής γυψοσανίδα, διαμόρφωση μπάνιου" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="filter.residential">Οικιστικό</span>
+            <h3 data-i18n="gallery.bathroom">Υδατοστεγής γυψοσανίδα, διαμόρφωση μπάνιου</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="professional" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/project-office-1200.jpg" data-caption-key="work.office.title">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-office-400.webp 400w, assets/img/project-office-600.webp 600w, assets/img/project-office-900.webp 900w, assets/img/project-office-1200.webp 1200w" />
+              <img src="assets/img/project-office-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-office-400.jpg 400w, assets/img/project-office-600.jpg 600w, assets/img/project-office-900.jpg 900w, assets/img/project-office-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:work.office.alt" alt="Καθαρό εσωτερικό φινίρισμα σε ιατρείο" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="work.office.meta">Επαγγελματικό / Πελοπόννησος</span>
+            <h3 data-i18n="work.office.title">Ιατρείο</h3>
+          </div>
+        </li>
+
+        <li class="project-card" data-category="custom" data-reveal>
+          <button type="button" class="gallery-item" data-full="assets/img/project-koroni-1200.jpg" data-caption-key="work.koroni.title">
+            <picture>
+              <source type="image/webp" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-koroni-400.webp 400w, assets/img/project-koroni-600.webp 600w, assets/img/project-koroni-900.webp 900w, assets/img/project-koroni-1200.webp 1200w" />
+              <img src="assets/img/project-koroni-600.jpg" sizes="(min-width: 78em) 292px, (min-width: 64em) 23vw, (min-width: 36em) 46vw, 90vw"
+                srcset="assets/img/project-koroni-400.jpg 400w, assets/img/project-koroni-600.jpg 600w, assets/img/project-koroni-900.jpg 900w, assets/img/project-koroni-1200.jpg 1200w"
+                width="1200" height="1200" loading="lazy" decoding="async"
+                data-i18n-attr="alt:work.koroni.alt" alt="Ολοκληρωμένο έργο εσωτερικής κατασκευής στην Κορώνη" />
+            </picture>
+          </button>
+          <div class="project-meta">
+            <span data-i18n="work.koroni.meta">Ειδική κατασκευή / Κορώνη</span>
+            <h3 data-i18n="work.koroni.title">Φτιαγμένο για να ζεις</h3>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <button class="lightbox-close" id="lightbox-close" type="button" data-i18n-attr="aria-label:lightbox.close" aria-label="Κλείσιμο">
+        <span aria-hidden="true">✕</span>
+      </button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" data-i18n-attr="aria-label:lightbox.prev" aria-label="Προηγούμενη φωτογραφία">
+        <span aria-hidden="true">←</span>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+        <p class="lightbox-counter" id="lightbox-counter"></p>
+      </figure>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" data-i18n-attr="aria-label:lightbox.next" aria-label="Επόμενη φωτογραφία">
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html" data-i18n-attr="aria-label:brand.ariaTop" aria-label="Komini Construction — επιστροφή στην αρχή">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-text">KOMINI <small>CONSTRUCTION</small></span>
+    </a>
+    <div class="footer-info">
+      <p data-i18n="footer.tagline">Γυψοσανίδα και εσωτερικές διαμορφώσεις<br />Μεσσηνία / Πελοπόννησος / Ελλάδα</p>
+      <a href="index.html#contact"><span data-i18n="footer.cta">Ξεκινήστε μια συζήτηση</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="copyright">© 2026 Komini Construction</p>
+  </footer>
+
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</body>
+</html>
