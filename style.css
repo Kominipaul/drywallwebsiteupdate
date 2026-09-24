@@ -540,64 +540,93 @@
     cursor: pointer;
   }
 
+  /* Full-bleed viewer, not a centered card: the photo itself is the point,
+     so it gets the whole screen and every control floats on top of it
+     instead of taking a slice of width away from it. */
   .lightbox {
     position: fixed;
     inset: 0;
     z-index: 200;
-    display: grid;
-    place-items: center;
-    padding: var(--gutter);
-    background: rgb(12 14 11 / .92);
+    background: rgb(10 11 9 / .98);
   }
   .lightbox[hidden] { display: none; }
   .lightbox-dialog {
     position: relative;
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    align-items: center;
-    gap: 1rem;
     width: 100%;
-    max-width: 64rem;
+    height: 100%;
+    padding: max(.75rem, env(safe-area-inset-top, 0px)) max(.75rem, env(safe-area-inset-right, 0px))
+             max(.75rem, env(safe-area-inset-bottom, 0px)) max(.75rem, env(safe-area-inset-left, 0px));
   }
-  .lightbox-figure { min-width: 0; display: grid; justify-items: center; gap: .75rem; }
+  .lightbox-figure {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    display: grid;
+    place-items: center;
+  }
   .lightbox-figure img {
     max-width: 100%;
-    max-height: 78svh;
+    max-height: 100%;
     width: auto;
     height: auto;
-    border-radius: var(--r);
     object-fit: contain;
+    border-radius: var(--r);
   }
-  .lightbox-figure figcaption { color: var(--on-dark); font-size: var(--fs-sm); text-align: center; max-width: 60ch; }
-  .lightbox-counter { color: var(--on-dark-mute); font-size: var(--fs-xs); letter-spacing: .08em; text-transform: uppercase; }
+  /* Caption + counter sit over the photo's bottom edge on a scrim, rather
+     than shrinking the image to make room below it. */
+  .lightbox-figure figcaption {
+    position: absolute;
+    inset: auto 3.5rem 0 3.5rem;
+    padding: 3rem 0 1rem;
+    background: linear-gradient(0deg, rgb(10 11 9 / .85), transparent);
+    color: var(--on-dark);
+    font-size: var(--fs-sm);
+    text-align: center;
+    pointer-events: none;
+  }
+  .lightbox-counter {
+    display: block;
+    margin-top: .35rem;
+    color: var(--on-dark-mute);
+    font-size: var(--fs-xs);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
   .lightbox-close {
     position: absolute;
-    top: -3.25rem;
-    right: 0;
+    top: max(.75rem, env(safe-area-inset-top, 0px));
+    right: max(.75rem, env(safe-area-inset-right, 0px));
+    z-index: 1;
     display: grid;
     place-items: center;
     width: var(--tap);
     height: var(--tap);
     border: 0;
     border-radius: 50%;
-    background: var(--ink);
+    background: rgb(27 30 26 / .8);
     color: var(--on-dark);
     font-size: 1.1rem;
     cursor: pointer;
   }
   .lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
     display: grid;
     place-items: center;
-    flex: 0 0 auto;
     width: var(--tap);
     height: var(--tap);
     border: 0;
     border-radius: 50%;
-    background: var(--ink);
+    background: rgb(27 30 26 / .8);
     color: var(--acid);
     font-size: 1.25rem;
     cursor: pointer;
   }
+  .lightbox-prev { left: max(.5rem, env(safe-area-inset-left, 0px)); }
+  .lightbox-next { right: max(.5rem, env(safe-area-inset-right, 0px)); }
 
   /* ---------- Before / after comparison ---------- */
   .comparison { --em: var(--acid); --eyebrow: var(--acid); background: var(--ink); color: var(--on-dark); }
