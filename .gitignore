@@ -1,0 +1,3 @@
+# Raw, uncompressed source photos — see tools/compress-images.py.
+# Only the compressed derivatives in assets/img/ are committed.
+tools/incoming/
