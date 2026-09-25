@@ -1,23 +1,3 @@
-/* ============================================================================
-   Komini Construction — stylesheet
-   Mobile-first. Layer order below is the cascade order (later layers win).
-
-   Breakpoints (min-width, em-based so they respect user font settings):
-     base    320–575px   phones
-     36em    576px       large phones / small tablets portrait
-     48em    768px       tablets
-     64em    1024px      desktop  (nav switches from drawer to inline row)
-     78em    1248px      wide desktop (container hits --max)
-   ========================================================================= */
-
-/* ---------------------------------------------------------------- fonts --
-   Self-hosted rather than pulled from the Google Fonts CDN: it removes a
-   render-blocking third-party request (and the extra DNS + TLS handshake),
-   and keeps visitor IPs off a third-party server, which matters for an EU
-   business. Both families are variable fonts, so one file per subset covers
-   every weight the site uses. font-display:swap paints text immediately in
-   the fallback rather than leaving it invisible.
-   Fonts: DM Sans and Space Grotesk, SIL Open Font License 1.1.            */
 @font-face {
   font-family: "DM Sans";
   font-style: normal;
@@ -53,20 +33,17 @@
 
 @layer reset, tokens, base, layout, components, utilities;
 
-/* ---------------------------------------------------------------- reset -- */
 @layer reset {
   *, *::before, *::after { box-sizing: border-box; }
 
   html {
     scroll-behavior: smooth;
-    -webkit-text-size-adjust: 100%;   /* stop iOS inflating text on rotate */
+    -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }
 
   body { margin: 0; }
 
-  /* Media never escapes its container — the single biggest source of
-     horizontal overflow on small screens. */
   img, picture, svg, video { display: block; max-width: 100%; }
   img, video { height: auto; }
 
@@ -77,66 +54,50 @@
   ul[role="list"] { list-style: none; margin: 0; padding: 0; }
 }
 
-/* --------------------------------------------------------------- tokens -- */
 @layer tokens {
   :root {
-    /* -- Surfaces ------------------------------------------------------- */
-    --ink:        #1b1e1a;   /* near-black, warm */
-    --ink-soft:   #2a2e27;   /* raised surface on dark */
-    --paper:      #f6f6f1;   /* page background */
-    --soft:       #eaeae1;   /* alternate light band */
 
-    /* -- Brand ---------------------------------------------------------- */
-    --acid:       #d7ef65;   /* signature lime — ONLY on dark surfaces */
-    --accent-ink: #4d6318;   /* lime's readable sibling for light surfaces
-                                6.09:1 on --paper, 5.41:1 on --soft  (AA) */
-    --accent-dim: #3c4d12;   /* for text sitting on the --acid band, 7.26:1 */
+    --ink:        #1b1e1a;
+    --ink-soft:   #2a2e27;
+    --paper:      #f6f6f1;
+    --soft:       #eaeae1;
 
-    /* -- Text ----------------------------------------------------------- */
-    --muted:        #5c5f57; /* 5.90:1 on --paper, 5.24:1 on --soft   (AA) */
-    --on-dark:      #f7f7f2; /* 15.6:1 on --ink                      (AAA) */
-    --on-dark-mute: #b9bdb1; /* 8.78:1 on --ink                      (AAA) */
+    --acid:       #d7ef65;
+    --accent-ink: #4d6318;
+    --accent-dim: #3c4d12;
 
-    /* -- Lines ---------------------------------------------------------- */
-    --line:        #d3d4c9;  /* decorative hairlines */
-    --line-strong: #8b8e82;  /* interactive borders — 3.09:1 (AA non-text) */
+    --muted:        #5c5f57;
+    --on-dark:      #f7f7f2;
+    --on-dark-mute: #b9bdb1;
 
-    /* -- Type ----------------------------------------------------------- */
+    --line:        #d3d4c9;
+    --line-strong: #8b8e82;
+
     --font-body:    "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
-    /* Fluid scale. Minimums are chosen so nothing drops below ~12px and so
-       the longest headline ("Have a project") fits its column at every width. */
-    /* Sized against the real Space Grotesk metrics: "Spaces built" measures
-       ~5.82em, so these keep the headline on its designed two lines from
-       320px up, with ~10% slack for font-size preferences. */
     --fs-display: clamp(2.75rem, 12vw, 7.5rem);
     --fs-h2:      clamp(2rem, 6vw, 4rem);
     --fs-h3:      clamp(1.125rem, 1.6vw, 1.5rem);
     --fs-lead:    clamp(1rem, 1.2vw, 1.125rem);
     --fs-body:    1rem;
     --fs-sm:      0.875rem;
-    --fs-xs:      0.75rem;      /* 12px floor — never smaller */
+    --fs-xs:      0.75rem;
 
-    /* -- Rhythm --------------------------------------------------------- */
     --max:      1240px;
     --gutter:   clamp(1.25rem, 4vw, 2rem);
-    /* Container padding. Uses 100% (NOT 100vw) so the desktop scrollbar
-       can't push content sideways. env() keeps it clear of iOS notches. */
+
     --pad-l: max(calc(var(--gutter) + env(safe-area-inset-left,  0px)), calc((100% - var(--max)) / 2));
     --pad-r: max(calc(var(--gutter) + env(safe-area-inset-right, 0px)), calc((100% - var(--max)) / 2));
     --section-y: clamp(4rem, 9vw, 8.5rem);
     --header-h: 4rem;
 
-    /* -- Shape & motion ------------------------------------------------- */
     --r:      10px;
     --r-lg:   16px;
-    --tap:    2.75rem;                        /* 44px — minimum touch target */
+    --tap:    2.75rem;
     --ease:     cubic-bezier(.4, 0, .2, 1);
     --ease-out: cubic-bezier(.16, 1, .3, 1);
 
-    /* Per-surface accent. Sections override --em / --eyebrow rather than
-       every heading having to know what it sits on. */
     --em: var(--accent-ink);
     --eyebrow: var(--muted);
   }
@@ -144,7 +105,6 @@
   @media (min-width: 64em) { :root { --header-h: 4.75rem; } }
 }
 
-/* ----------------------------------------------------------------- base -- */
 @layer base {
   body {
     background: var(--paper);
@@ -153,9 +113,7 @@
     font-size: var(--fs-body);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
-    /* Safety net only — every real overflow source is fixed at the root.
-       `clip` (unlike `hidden`) does not create a scroll container, so it
-       cannot break position: sticky on the header. */
+
     overflow-x: clip;
   }
 
@@ -163,7 +121,7 @@
     font-family: var(--font-display);
     font-weight: 600;
     text-wrap: balance;
-    /* Long words break rather than overflowing at 320px. */
+
     overflow-wrap: break-word;
   }
   h1 { font-size: var(--fs-display); line-height: .94; letter-spacing: -.015em; }
@@ -182,26 +140,23 @@
     text-transform: uppercase;
   }
 
-  /* One visible focus style for the whole site (WCAG 2.4.7). */
   :focus-visible {
     outline: 3px solid var(--accent-ink);
     outline-offset: 3px;
     border-radius: 2px;
   }
-  /* Dark surfaces need the light accent instead, or the ring disappears. */
+
   .hero :focus-visible,
   .comparison :focus-visible,
   .site-footer :focus-visible { outline-color: var(--acid); }
-  /* The nav is a dark drawer below 64em and a light inline row above it. */
+
   @media (max-width: 63.99em) {
     .site-nav :focus-visible { outline-color: var(--acid); }
   }
 
-  /* Sticky header would otherwise cover the top of a jumped-to section. */
   section[id] { scroll-margin-top: var(--header-h); }
 }
 
-/* --------------------------------------------------------------- layout -- */
 @layer layout {
   .section {
     padding-block: var(--section-y);
@@ -212,10 +167,8 @@
   .section-heading .eyebrow { margin-bottom: 1.25rem; }
 }
 
-/* ----------------------------------------------------------- components -- */
 @layer components {
 
-  /* ---------- Skip link ---------- */
   .skip-link {
     position: fixed;
     top: .5rem; left: .5rem;
@@ -231,11 +184,10 @@
   }
   .skip-link:focus-visible { transform: none; }
 
-  /* ---------- Header ---------- */
   .site-header {
     position: sticky;
     top: 0;
-    z-index: 70;                 /* whole header sits above the drawer backdrop */
+    z-index: 70;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -244,11 +196,7 @@
     padding-inline: var(--pad-l) var(--pad-r);
     padding-block: .5rem;
   }
-  /* The drawer is a DOM child of the header, so it lives inside the header's
-     stacking context and would paint over the close button. Painting the bar
-     itself as a pseudo-element lets us order the three pieces explicitly:
-       ::before (bar) = 1, brand + toggle + desktop nav = 2, drawer = 0.
-     The bar therefore always covers the top of the open drawer. */
+
   .site-header::before {
     content: "";
     position: absolute;
@@ -257,7 +205,7 @@
     background: var(--paper);
     transition: box-shadow .25s var(--ease);
   }
-  /* Subtle lift once the page scrolls, so the bar separates from content. */
+
   .site-header.is-scrolled::before { box-shadow: 0 1px 0 var(--line), 0 8px 24px -18px rgb(0 0 0 / .55); }
 
   .site-header > .brand,
@@ -266,18 +214,18 @@
   .brand {
     display: inline-flex;
     align-items: center;
-    min-height: var(--tap);      /* the logo is a link — it needs a real target too */
+    min-height: var(--tap);
     gap: .5rem;
     font-family: var(--font-display);
     font-weight: 700;
     font-size: clamp(.8rem, 2.6vw, 1rem);
     letter-spacing: .08em;
-    flex-shrink: 0;              /* never let the logo squash */
+    flex-shrink: 0;
   }
   .brand-mark {
     display: grid;
     place-items: center;
-    flex: 0 0 auto;              /* the square stays square under flex pressure */
+    flex: 0 0 auto;
     width: 2.25rem; height: 2.25rem;
     background: var(--ink);
     color: var(--acid);
@@ -289,12 +237,11 @@
     display: block;
     color: var(--muted);
     font-family: var(--font-body);
-    font-size: .5rem;            /* 8px — decorative lockup, repeats the visible word above */
+    font-size: .5rem;
     font-weight: 700;
     letter-spacing: .18em;
   }
 
-  /* ---------- Menu button (mobile + tablet) ---------- */
   .menu-toggle {
     display: inline-flex;
     align-items: center;
@@ -302,7 +249,7 @@
     min-height: var(--tap);
     min-width: var(--tap);
     padding: .5rem .65rem;
-    margin-right: -.65rem;       /* optical alignment without shrinking the target */
+    margin-right: -.65rem;
     cursor: pointer;
     border-radius: var(--r);
     font-size: var(--fs-xs);
@@ -317,16 +264,15 @@
     border-radius: 2px;
     transition: transform .3s var(--ease), opacity .2s var(--ease);
   }
-  /* Bars morph into an X while the drawer is open. */
+
   [aria-expanded="true"] .menu-bars span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
   [aria-expanded="true"] .menu-bars span:nth-child(2) { opacity: 0; }
   [aria-expanded="true"] .menu-bars span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
-  /* ---------- Navigation: off-canvas drawer below 64em ---------- */
   .site-nav {
     position: fixed;
     inset: 0 0 0 auto;
-    z-index: 0;                    /* under the header bar (::before), over the backdrop */
+    z-index: 0;
     width: min(86vw, 21rem);
     display: flex;
     flex-direction: column;
@@ -340,9 +286,9 @@
     letter-spacing: .06em;
     text-transform: uppercase;
     overflow-y: auto;
-    overscroll-behavior: contain;  /* scrolling the drawer never leaks to the page */
+    overscroll-behavior: contain;
     transform: translateX(100%);
-    visibility: hidden;            /* also removes the links from the tab order */
+    visibility: hidden;
     transition: transform .38s var(--ease-out), visibility .38s linear;
   }
   .site-nav.is-open { transform: none; visibility: visible; }
@@ -350,7 +296,7 @@
   .site-nav a {
     display: flex;
     align-items: center;
-    min-height: 3.25rem;           /* 52px touch target */
+    min-height: 3.25rem;
     padding: .25rem .25rem;
     border-bottom: 1px solid rgb(255 255 255 / .09);
     transition: color .2s var(--ease), padding-left .2s var(--ease);
@@ -358,8 +304,6 @@
   .site-nav .nav-cta { color: var(--acid); border-bottom-color: transparent; }
   .site-nav .nav-cta span { margin-left: .4rem; }
 
-  /* ---------- Language switcher — a native <select> reads and behaves
-     correctly everywhere for free, so no custom dropdown widget. ---------- */
   .lang-switch { margin-top: .75rem; }
   .lang-switch select {
     width: 100%;
@@ -389,7 +333,6 @@
   .nav-backdrop.is-visible { opacity: 1; }
   .nav-backdrop[hidden] { display: none; }
 
-  /* ---------- Buttons ---------- */
   .button {
     display: inline-flex;
     align-items: center;
@@ -412,12 +355,11 @@
   .button-dark  { background: var(--ink);  color: var(--acid); width: 100%; }
   .button:active { transform: translateY(1px) scale(.995); }
 
-  /* ---------- Hero ---------- */
   .hero {
     --em: var(--acid);
     --eyebrow: var(--on-dark-mute);
     position: relative;
-    isolation: isolate;            /* a clean stacking context — no z-index leaks */
+    isolation: isolate;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -430,12 +372,7 @@
   }
   .hero-media { position: absolute; inset: auto 0 0 0; height: 76%; z-index: -1; }
   .hero-media img { width: 100%; height: 100%; object-fit: cover; opacity: .9; }
-  /* Scrim shaped around the text rather than applied flat, so the photo stays
-     visible where nothing sits on it:
-       0–22%  near-solid  — .hero-note lives here and must stay legible
-                            over an unpredictable photo (>=5:1 either way)
-       ~45%   .32         — the open band where the photo actually reads
-       75%+   dark → ink  — behind .hero-intro and the headline            */
+
   .hero-media::after {
     content: "";
     position: absolute; inset: 0;
@@ -462,7 +399,6 @@
   }
   .hero-note span { color: var(--acid); font-weight: 700; margin-right: .6rem; }
 
-  /* ---------- Services ---------- */
   .services .service-list { border-top: 1px solid var(--line); }
   .service {
     display: grid;
@@ -474,11 +410,10 @@
   }
   .service-number, .service-arrow { color: var(--accent-ink); font-size: var(--fs-xs); font-weight: 700; }
   .service-arrow { font-size: 1.25rem; line-height: 1; }
-  .service-body { min-width: 0; }          /* lets long words wrap inside the grid cell */
+  .service-body { min-width: 0; }
   .service h3 { margin-bottom: .5rem; }
   .service p { color: var(--muted); font-size: var(--fs-sm); max-width: 46ch; }
 
-  /* ---------- Work ---------- */
   .work { background: var(--soft); }
   .work-lede { color: var(--muted); font-size: var(--fs-sm); max-width: 46ch; margin-top: 1.5rem; }
 
@@ -488,7 +423,7 @@
     gap: 2.5rem 1.5rem;
     margin-top: 3rem;
   }
-  .project-card { min-width: 0; }          /* grid children must be allowed to shrink */
+  .project-card { min-width: 0; }
   .project-card img {
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -508,10 +443,6 @@
   .project-meta h3 { margin-top: .3rem; }
   .work-more { margin-top: 2.5rem; }
 
-  /* ---------- Gallery page: category filter + lightbox ---------- */
-  /* This section's <h1> is the page's single top-level heading, but should
-     read at the same scale as every other section's h2, not the hero's
-     oversized display size. */
   .gallery-intro h1 { font-size: var(--fs-h2); line-height: .98; letter-spacing: -.01em; }
   .filter-bar { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2rem; }
   .filter-btn {
@@ -540,14 +471,12 @@
     cursor: pointer;
   }
 
-  /* Full-bleed viewer, not a centered card: the photo itself is the point,
-     so it gets the whole screen and every control floats on top of it
-     instead of taking a slice of width away from it. */
   .lightbox {
     position: fixed;
     inset: 0;
     z-index: 200;
-    background: rgb(10 11 9 / .98);
+
+    background: rgb(10 11 9);
   }
   .lightbox[hidden] { display: none; }
   .lightbox-dialog {
@@ -573,8 +502,7 @@
     object-fit: contain;
     border-radius: var(--r);
   }
-  /* Caption + counter sit over the photo's bottom edge on a scrim, rather
-     than shrinking the image to make room below it. */
+
   .lightbox-figure figcaption {
     position: absolute;
     inset: auto 3.5rem 0 3.5rem;
@@ -628,7 +556,6 @@
   .lightbox-prev { left: max(.5rem, env(safe-area-inset-left, 0px)); }
   .lightbox-next { right: max(.5rem, env(safe-area-inset-right, 0px)); }
 
-  /* ---------- Before / after comparison ---------- */
   .comparison { --em: var(--acid); --eyebrow: var(--acid); background: var(--ink); color: var(--on-dark); }
   .comparison-lede { color: var(--on-dark-mute); max-width: 40ch; margin-top: 1.25rem; }
   .comparison-copy { margin-bottom: 2.5rem; }
@@ -640,9 +567,9 @@
     overflow: hidden;
     border-radius: var(--r-lg);
     cursor: ew-resize;
-    touch-action: none;            /* pointer drags move the handle, not the page */
+    touch-action: none;
     user-select: none;
-    -webkit-user-select: none;     /* iOS Safari still text-selects without this */
+    -webkit-user-select: none;
   }
   .compare-img {
     position: absolute; inset: 0;
@@ -650,8 +577,7 @@
     object-fit: cover;
     pointer-events: none;
   }
-  /* Clipping a full-size overlay means neither photo rescales as you drag —
-     the old width-based reveal re-cropped the "after" image on every move. */
+
   .compare-after { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--pos)); }
 
   .compare-handle {
@@ -659,7 +585,7 @@
     top: 0; bottom: 0;
     left: var(--pos);
     z-index: 3;
-    width: var(--tap);             /* 44px grab area around a 3px visual line */
+    width: var(--tap);
     transform: translateX(-50%);
     cursor: ew-resize;
     touch-action: none;
@@ -703,7 +629,6 @@
   .label-before { left: .75rem; }
   .label-after  { right: .75rem; }
 
-  /* ---------- About ---------- */
   .about-stamp {
     display: grid;
     align-content: center;
@@ -742,7 +667,6 @@
   }
   .text-link span { color: var(--accent-ink); margin-left: .4rem; }
 
-  /* ---------- Trust band ---------- */
   .trust {
     --eyebrow: var(--accent-dim);
     background: var(--acid);
@@ -783,7 +707,6 @@
     margin-top: 1.25rem;
   }
 
-  /* ---------- Contact ---------- */
   .contact-heading { margin-bottom: 2.5rem; }
   .contact-lede { color: var(--muted); max-width: 40ch; margin-top: 1.25rem; }
 
@@ -803,10 +726,10 @@
     background: transparent;
     border: 0;
     border-bottom: 1px solid var(--line-strong);
-    border-radius: 0;              /* iOS adds its own radius otherwise */
+    border-radius: 0;
     -webkit-appearance: none;
     appearance: none;
-    font-size: 1rem;               /* <16px makes iOS Safari zoom on focus */
+    font-size: 1rem;
     resize: vertical;
     transition: border-color .2s var(--ease);
   }
@@ -817,10 +740,8 @@
   .field-error { color: #8f2917; font-size: var(--fs-xs); font-weight: 700; }
   .form-note { color: var(--muted); font-size: var(--fs-xs); }
 
-  /* Honeypot — off-screen rather than display:none so bots still fill it. */
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
-  /* ---------- Footer ---------- */
   .site-footer {
     display: flex;
     flex-direction: column;
@@ -846,8 +767,6 @@
   .site-footer a:not(.brand) span { margin-left: .35rem; }
   .copyright { font-size: var(--fs-xs); }
 
-  /* ---------- Scroll reveal ---------- */
-  /* Hidden only when JS is present, so the page is fully readable without it. */
   .js [data-reveal] { opacity: 0; transform: translateY(1.25rem); }
   .js [data-reveal].is-visible {
     opacity: 1;
@@ -855,18 +774,12 @@
     transition: opacity .7s var(--ease-out), transform .7s var(--ease-out);
   }
 
-  /* =========================================================================
-     ≥ 36em (576px) — large phones: projects go two-up, stats go three-up
-     ====================================================================== */
   @media (min-width: 36em) {
     .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     .hero-eyebrow { gap: .35rem 3rem; }
   }
 
-  /* =========================================================================
-     ≥ 48em (768px) — tablets
-     ====================================================================== */
   @media (min-width: 48em) {
     .section-heading { margin-bottom: 3rem; }
     .service { grid-template-columns: 2rem 1fr auto; gap: 1rem 1.5rem; padding: 2rem 0; }
@@ -889,15 +802,10 @@
     }
   }
 
-  /* =========================================================================
-     ≥ 64em (1024px) — desktop. Nav becomes an inline row; sections go 2-up.
-     ====================================================================== */
   @media (min-width: 64em) {
     .menu-toggle { display: none; }
-    .nav-backdrop { display: none !important; }   /* can never trap a desktop user */
+    .nav-backdrop { display: none !important; }
 
-    /* Unwind every drawer property — the nav is a plain flex row again.
-       relative + z-index:2 keeps the links above the header's ::before bar. */
     .site-nav {
       position: relative;
       z-index: 2;
@@ -938,10 +846,7 @@
     }
 
     .hero {
-      /* From 64em up the hero is two columns, so the headline no longer has the
-         full width to work with. "Spaces built" measures ~6.74em; this cap keeps
-         it on one line (and the headline on the designed two lines) from 1024px
-         all the way up, instead of collapsing to a ragged three. */
+
       --fs-display: clamp(4rem, 7.6vw, 6.25rem);
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
@@ -958,17 +863,14 @@
       align-self: end;
     }
     .hero-media img { opacity: 1; }
-    /* Two layers: the horizontal one blends the photo into the copy column,
-       the vertical one softens the photo's top edge, which was otherwise a
-       hard horizontal seam across the hero. */
+
     .hero-media::after {
       background:
         linear-gradient(90deg, var(--ink) 0%, rgb(27 30 26 / .35) 32%, transparent 60%),
         linear-gradient(180deg, var(--ink) 0%, rgb(27 30 26 / .5) 8%, transparent 22%);
     }
     .hero-copy { grid-column: 1; grid-row: 1; align-self: center; }
-    /* Kept in the left column: over on the right it sat on the bright part of
-       the photo, where the muted grey lost its contrast entirely. */
+
     .hero-note { grid-column: 1; grid-row: 2; justify-self: start; align-self: end; }
 
     .services {
@@ -1013,10 +915,6 @@
     .trust-item { padding-left: 1.5rem; }
   }
 
-  /* =========================================================================
-     Hover effects only where a real pointer exists — otherwise they stick
-     on after a tap on touch devices.
-     ====================================================================== */
   @media (hover: hover) and (pointer: fine) {
     .site-nav a:hover { color: var(--accent-ink); }
     .site-nav:not(.is-open) .nav-cta:hover span { color: var(--accent-ink); }
@@ -1029,16 +927,13 @@
     .lightbox-close:hover, .lightbox-nav:hover { filter: brightness(1.15); }
   }
 
-  /* Drawer links get their hover from the dark palette instead. */
   @media (hover: hover) and (pointer: fine) and (max-width: 63.99em) {
     .site-nav a:hover { color: var(--acid); padding-left: .6rem; }
   }
 }
 
-/* ------------------------------------------------------------ utilities -- */
 @layer utilities {
-  /* Locks the page behind the drawer. JS pins the scroll offset in --scroll-y
-     because iOS Safari ignores overflow:hidden on <body>. */
+
   body.nav-open, body.lightbox-open {
     position: fixed;
     top: calc(var(--scroll-y, 0px) * -1);
