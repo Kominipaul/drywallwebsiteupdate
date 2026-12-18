@@ -1,0 +1,10 @@
+.git
+.github
+tools
+deploy
+Dockerfile
+docker-compose.yml
+.dockerignore
+wrangler.jsonc
+README.md
+.assetsignore

@@ -739,6 +739,8 @@
   .field [aria-invalid="true"] { border-bottom-color: #a6301c; border-bottom-width: 2px; }
   .field-error { color: #8f2917; font-size: var(--fs-xs); font-weight: 700; }
   .form-note { color: var(--muted); font-size: var(--fs-xs); }
+  .form-direct { font-size: var(--fs-sm, 0.95rem); }
+  .form-direct a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
 
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
