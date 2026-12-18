@@ -934,6 +934,185 @@
   }
 }
 
+/* ============================================================================
+   Photo-first layer: full-bleed hero slideshow, home mosaic, masonry gallery.
+   Kept in its own block (same "components" layer, later in source) so it
+   overrides the earlier, smaller photo treatments without touching them.
+   ========================================================================= */
+@layer components {
+  /* ---- Hero: photo fills the whole section ---- */
+  .hero { min-height: min(100svh, 52rem); }
+  .hero-media {
+    inset: 0; width: auto; height: auto;
+    /* The desktop hero is a grid whose old rule bottom-aligned this layer */
+    align-self: stretch; justify-self: stretch;
+  }
+  .hero-slide {
+    position: absolute; inset: 0;
+    opacity: 0;
+    transition: opacity 1.6s var(--ease);
+  }
+  .hero-slide.is-active { opacity: 1; }
+  .hero-slide picture, .hero-slide img { display: block; width: 100%; height: 100%; }
+  .hero-slide img {
+    object-fit: cover;
+    opacity: 1;
+    transform: scale(1.08);
+    transition: transform 9s linear;
+  }
+  .hero-slide.is-active img { transform: scale(1); }
+  .hero-slide.pos-bottom img { object-position: center 85%; }
+  .hero-media::after {
+    z-index: 1;
+    background:
+      linear-gradient(0deg, rgb(20 22 19 / .96) 0%, rgb(20 22 19 / .7) 34%, rgb(20 22 19 / .18) 62%, rgb(20 22 19 / .55) 100%);
+  }
+  .hero h1 { text-shadow: 0 2px 30px rgb(0 0 0 / .35); }
+
+  /* Phones: a portrait screen would crop the landscape photos too hard, so
+     the photo takes the top of the hero and fades into the copy below it. */
+  @media (max-width: 63.99em) {
+    .hero { min-height: min(100svh, 50rem); }
+    .hero-media { inset: 0 0 auto 0; height: 66%; }
+    .hero-media::after {
+      background: linear-gradient(0deg, var(--ink) 0%, rgb(20 22 19 / .55) 30%, transparent 60%, rgb(20 22 19 / .35) 100%);
+    }
+    .hero-dots { top: 1.25rem; bottom: auto; }
+  }
+  .hero-intro { color: #e3e6dc; }
+
+  .hero-dots {
+    position: absolute;
+    right: var(--pad-r);
+    bottom: calc(2.6rem + env(safe-area-inset-bottom, 0px));
+    display: flex; gap: .4rem;
+  }
+  .hero-dots span {
+    width: 1.6rem; height: 3px; border-radius: 2px;
+    background: rgb(255 255 255 / .35);
+    transition: background .4s var(--ease), width .4s var(--ease);
+  }
+  .hero-dots span.is-active { background: var(--acid); width: 2.6rem; }
+
+  /* ---- Home: photo mosaic ---- */
+  .mosaic {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(9.5rem, 40vw, 15rem);
+    grid-auto-flow: dense;
+    gap: .6rem;
+    margin-top: 3rem;
+    padding: 0;
+  }
+  .mosaic-tile { position: relative; min-width: 0; border-radius: var(--r); overflow: hidden; background: var(--ink); }
+  .tile-feature { grid-column: span 2; grid-row: span 2; }
+  .tile-wide { grid-column: span 2; }
+
+  .mosaic-tile .gallery-item,
+  .mosaic-tile picture { position: relative; display: block; width: 100%; height: 100%; }
+  .mosaic-tile img {
+    display: block; width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform .9s var(--ease-out), opacity .4s var(--ease);
+  }
+  .tile-caption {
+    position: absolute; inset: auto 0 0 0;
+    display: grid; gap: .2rem;
+    padding: 3rem 1rem .9rem;
+    background: linear-gradient(180deg, transparent, rgb(12 13 11 / .78));
+    color: #fff;
+    text-align: left;
+    pointer-events: none;
+  }
+  .tile-meta {
+    color: var(--acid);
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+  .tile-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(.92rem, 1.25vw, 1.15rem);
+    line-height: 1.2;
+  }
+  .tile-feature .tile-title { font-size: clamp(1.1rem, 2vw, 1.6rem); }
+  .tile-feature .tile-caption { padding: 4rem 1.4rem 1.3rem; }
+  .mosaic-tile .gallery-item:focus-visible { outline: 3px solid var(--acid); outline-offset: -3px; }
+
+  @media (max-width: 35.99em) {
+    .mosaic-tile:not(.tile-feature):not(.tile-wide) .tile-meta { display: none; }
+    .mosaic-tile:not(.tile-feature):not(.tile-wide) .tile-caption { padding: 2rem .7rem .6rem; }
+  }
+  @media (min-width: 64em) {
+    .mosaic {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: clamp(12rem, 17vw, 16.5rem);
+      gap: .9rem;
+      margin-top: 4rem;
+    }
+  }
+
+  /* ---- Gallery page: masonry at true proportions ---- */
+  .gallery-grid {
+    list-style: none;
+    columns: 1;
+    column-gap: .9rem;
+    margin-top: 3rem;
+    padding: 0;
+  }
+  .gallery-grid .project-card {
+    position: relative;
+    break-inside: avoid;
+    margin-bottom: .9rem;
+    border-radius: var(--r);
+    overflow: hidden;
+    background: var(--ink);
+  }
+  .gallery-grid .project-card[hidden] { display: none; }
+  .gallery-grid .project-card img {
+    display: block;
+    width: 100%; height: auto;
+    aspect-ratio: auto;
+    border-radius: 0;
+    filter: none;
+    transition: transform .9s var(--ease-out);
+  }
+  .gallery-grid .project-meta {
+    position: absolute; inset: auto 0 0 0;
+    padding: 3.5rem 1rem 1rem;
+    background: linear-gradient(180deg, transparent, rgb(12 13 11 / .8));
+    pointer-events: none;
+  }
+  .gallery-grid .project-meta span { color: var(--acid); font-size: .68rem; }
+  .gallery-grid .project-meta h3 { color: #fff; font-size: clamp(.95rem, 1.2vw, 1.1rem); }
+  @media (min-width: 36em) { .gallery-grid { columns: 2; } }
+  @media (min-width: 64em) { .gallery-grid { columns: 3; margin-top: 4rem; } }
+
+  /* Photos at full colour everywhere */
+  .project-card img { filter: none; }
+
+  @media (hover: hover) and (pointer: fine) {
+    .mosaic-tile:hover img,
+    .gallery-grid .project-card:hover img { transform: scale(1.045); }
+    .project-card:hover img { filter: none; }
+    .gallery-grid .project-card:hover img { transform: scale(1.045); }
+  }
+
+  @media (min-width: 64em) {
+    .hero { min-height: min(100svh, 56rem); }
+    .hero-media { inset: 0; width: auto; height: auto; }
+    .hero-media::after {
+      background:
+        linear-gradient(90deg, rgb(20 22 19 / .9) 0%, rgb(20 22 19 / .62) 34%, rgb(20 22 19 / .08) 68%, transparent 100%),
+        linear-gradient(180deg, rgb(20 22 19 / .55) 0%, transparent 18%, transparent 75%, rgb(20 22 19 / .6) 100%);
+    }
+    .hero-dots { bottom: clamp(4rem, 7vw, 7rem); }
+  }
+}
+
 @layer utilities {
 
   body.nav-open, body.lightbox-open {

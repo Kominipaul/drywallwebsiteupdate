@@ -16,6 +16,7 @@
     { code: 'fr', name: 'Français' },
     { code: 'it', name: 'Italiano' },
     { code: 'nl', name: 'Nederlands' },
+    { code: 'sv', name: 'Svenska' },
     { code: 'pl', name: 'Polski' },
     { code: 'bg', name: 'Български' },
     { code: 'ro', name: 'Română' }
@@ -998,6 +999,128 @@
       'gallery.villaKalamataExterior2': 'Вила, Каламата — завършена фасада',
       'gallery.villaKalamataShell': 'Вила, Каламата — външна облицовка по време на пристрояване'
     },
+    sv: {
+      'meta.title': 'Komini Construction | Gipsskivor & Interiörer',
+      'meta.description': 'Komini Construction skapar hållbara interiörer i gips, undertak och specialbyggen i hela Messinien och på Peloponnesos.',
+      'skip.link': 'Hoppa till innehållet',
+      'brand.ariaHome': 'Komini Construction — startsida',
+      'brand.ariaTop': 'Komini Construction — till toppen',
+      'nav.services': 'Tjänster',
+      'nav.projects': 'Projekt',
+      'nav.about': 'Om oss',
+      'nav.cta': 'Starta ett projekt',
+      'nav.openMenu': 'Öppna menyn',
+      'nav.closeMenu': 'Stäng menyn',
+      'nav.menuLabel': 'Meny',
+      'hero.eyebrow': 'Gips / undertak / interiörer',
+      'hero.since': 'Sedan 1996',
+      'hero.title': 'Rum byggda<br /><em>för att hålla.</em>',
+      'hero.intro': 'Noggrant gipsarbete för hem, företag och offentliga miljöer i hela Messinien och på Peloponnesos.',
+      'hero.cta': 'Se våra projekt',
+      'hero.imgAlt': 'En färdig interiör med slätt undertak och infällda spotlights',
+      'hero.note': 'Byggt med omsorg. Färdigt med precision.',
+      'services.eyebrow': 'Vad vi gör',
+      'services.title': 'Ett team.<br /><em>Varje lager.</em>',
+      'services.s1.title': 'Gipssystem',
+      'services.s1.body': 'Innerväggar, väggbeklädnader och ljudisolering – rent monterat och byggt för vardagen.',
+      'services.s2.title': 'Undertak &amp; detaljer',
+      'services.s2.body': 'Undertak, kurvor och specialformer som gör att arkitekturen känns genomtänkt.',
+      'services.s3.title': 'Renovering',
+      'services.s3.body': 'Pålitliga interiöra uppgraderingar för bostäder, butiker, banker, kontor och offentliga byggnader.',
+      'work.eyebrow': 'Utvalda projekt',
+      'work.title': 'Arbete som<br /><em>talar tyst.</em>',
+      'work.lede': 'Från ett enda rum till en hel kommersiell interiör är standarden densamma: genomtänkta detaljer, ärliga material och en finish som håller.',
+      'work.bank.meta': 'Kommersiellt / Kalamata',
+      'work.bank.title': 'National Bank',
+      'work.bank.alt': 'Gipsrenovering i National Banks kontor i Kalamata',
+      'work.villa.meta': 'Bostad / Messinien',
+      'work.villa.title': 'Oval Villa',
+      'work.villa.alt': 'Specialbyggd böjd gipsdetalj i Oval Villa',
+      'work.office.meta': 'Bostad / Peloponnesos',
+      'work.office.title': 'Privat bostad',
+      'work.office.alt': 'Ren interiör finish i en privat bostad',
+      'gallery.groupAlphaNafplio': 'Alpha Bank, Nafplio',
+      'gallery.groupAlphaTripoli': 'Alpha Bank, Tripoli',
+      'gallery.groupHome': 'Renovering av familjehem',
+      'gallery.groupStoneVilla': 'Stenvilla',
+      'gallery.groupOther': 'Fler projekt',
+      'work.koroni.meta': 'Specialbygge / Koroni',
+      'work.koroni.title': 'Gjort för att leva i',
+      'work.koroni.alt': 'Färdigt interiört byggprojekt i Koroni',
+      'compare.eyebrow': 'Skillnaden sitter i detaljerna',
+      'compare.title': 'Före möter<br /><em>efter.</em>',
+      'compare.lede': 'Bra gipsarbete förändrar hur ett rum känns. Dra i reglaget – eller använd piltangenterna – för att se förvandlingen.',
+      'compare.beforeAlt': 'Före: ett nakent stenskal med synlig takstol i trä',
+      'compare.afterAlt': 'Efter: samma rum med färdigt undertak och infällda spotlights',
+      'compare.handleAria': 'Visa efter-bilden',
+      'compare.labelBefore': 'Före',
+      'compare.labelAfter': 'Efter',
+      'compare.valuetext': '{n}% visas',
+      'about.stampLabel': 'års<br />hantverk',
+      'about.eyebrow': 'Människorna bakom väggarna',
+      'about.title': 'Byggt i<br /><em>Messinien.</em>',
+      'about.p1': 'Komini Construction har format interiörer sedan 1996. Vi arbetar med husägare, företag och offentliga verksamheter för att förvandla ritningar till hållbara, färdiga rum.',
+      'about.p2': 'Bland våra projekt finns Alpha Bank, National Bank, Piraeus Bank, Kalamatas kommunala teater, kontor och villor över hela Peloponnesos.',
+      'about.cta': 'Prata med teamet',
+      'trust.eyebrow': 'Byggt på förtroende',
+      'trust.item1': 'års erfarenhet',
+      'trust.item2': 'typer av miljöer',
+      'trust.item3': 'omsorg i finishen',
+      'trust.quote': '”Vi lägger samma omsorg i varje projekt, oavsett om det är ett familjehem eller en offentlig byggnad.”',
+      'contact.eyebrow': 'Låt oss bygga något bra',
+      'contact.title': 'Har du ett projekt<br /><em>på gång?</em>',
+      'contact.lede': 'Berätta lite om det så hör vi av oss.',
+      'contact.labelName': 'Namn',
+      'contact.placeholderName': 'Ditt namn',
+      'contact.errorName': 'Skriv ditt namn.',
+      'contact.labelEmail': 'E-post',
+      'contact.errorEmail': 'Ange en giltig e-postadress.',
+      'contact.labelMessage': 'Vad bygger du?',
+      'contact.placeholderMessage': 'Ett hem, kontor, en renovering...',
+      'contact.errorMessage': 'En eller två meningar räcker.',
+      'contact.submit': 'Skicka förfrågan',
+      'contact.formNote': 'Detta öppnar din e-postapp med förfrågan klar att skicka.',
+      'contact.direct': 'Eller mejla oss direkt:',
+      'contact.honeypotThanks': 'Tack – vi har tagit emot din förfrågan.',
+      'contact.checkFields': 'Kontrollera de markerade fälten.',
+      'contact.mailOpened': 'Din e-postapp bör öppnas nu. Tack.',
+      'contact.mailSubject': 'Projektförfrågan från {name}',
+      'contact.mailBodyName': 'Namn:',
+      'contact.mailBodyEmail': 'E-post:',
+      'footer.tagline': 'Gips och interiöra finishar<br />Messinien / Peloponnesos / Grekland',
+      'footer.cta': 'Starta en konversation',
+      'lang.label': 'Språk',
+      'nav.gallery': 'Galleri',
+      'work.viewGallery': 'Se hela galleriet',
+      'gallery.metaTitle': 'Projektgalleri | Komini Construction',
+      'gallery.metaDescription': 'Alla Komini Constructions projekt i ett galleri – gips, undertak och interiöra finishar i hela Messinien och på Peloponnesos.',
+      'gallery.eyebrow': 'Hela bilden',
+      'gallery.title': 'Varje projekt.<br /><em>Allt på ett ställe.</em>',
+      'gallery.lede': 'Bläddra bland allt – filtrera efter typ av miljö, eller klicka på ett foto för att se det större.',
+      'filter.groupLabel': 'Filtrera efter kategori',
+      'filter.all': 'Alla',
+      'filter.commercial': 'Kommersiellt',
+      'filter.residential': 'Bostäder',
+      'filter.professional': 'Yrkeslokaler',
+      'filter.custom': 'Specialbyggen',
+      'lightbox.close': 'Stäng',
+      'lightbox.prev': 'Föregående foto',
+      'lightbox.next': 'Nästa foto',
+      'lightbox.counter': '{current} av {total}',
+      'gallery.alphaBank1': 'Alpha Bank-kontor, Nafplio – montering av undertak',
+      'gallery.alphaBank2': 'Alpha Bank-kontor, Nafplio – takraster och belysning',
+      'gallery.bathroom': 'Fuktbeständig gipsvägg, badrumsrenovering',
+      'gallery.retail': 'Specialbyggd disk i gips för en butik',
+      'gallery.villaInterior1': 'Villainteriör – färdigt tak med havsutsikt',
+      'gallery.villaInterior2': 'Villainteriör – inbyggd förvaringsnisch',
+      'gallery.villaInterior3': 'Villainteriör – eldstadsomfattning i gips',
+      'gallery.villaInterior4': 'Villainteriör – takstomme i köket',
+      'gallery.villaKitchen': 'Villa – inbyggda köksbänkar och hyllor',
+      'gallery.villaKalamataCeiling': 'Villa, Kalamata – infälld takbelysning',
+      'gallery.villaKalamataExterior1': 'Villa, Kalamata – utvändig puts',
+      'gallery.villaKalamataExterior2': 'Villa, Kalamata – färdig fasad',
+      'gallery.villaKalamataShell': 'Villa, Kalamata – utvändig beklädnad under en tillbyggnad'
+    },
     ro: {
       'meta.title': 'Komini Construction | Gips-carton și finisaje interioare',
       'meta.description': 'Komini Construction creează interioare durabile din gips-carton, tavane și finisaje personalizate în toată Messinia și Peloponez.',
@@ -1125,19 +1248,33 @@
   var DEFAULT_LANG = 'el';
   var current = DEFAULT_LANG;
 
+  // Browser languages that have no dictionary of their own but whose
+  // speakers usually read one we do have (Norwegian/Danish → Swedish,
+  // Austrian/Swiss German is already "de-*", Flemish is "nl-BE").
+  var ALIASES = { nb: 'sv', nn: 'sv', no: 'sv', da: 'sv' };
+
   function detect() {
+    // 1. A language the visitor picked themselves always wins.
     try {
       var saved = localStorage.getItem('lang');
       if (saved && TRANSLATIONS[saved]) return saved;
     } catch (e) { /* private mode / storage blocked — fall through */ }
 
+    // 2. Otherwise follow the browser's preferred languages, in order.
     var candidates = (navigator.languages && navigator.languages.length)
       ? navigator.languages : [navigator.language || ''];
+    var foreign = false;
     for (var i = 0; i < candidates.length; i++) {
       var code = String(candidates[i]).slice(0, 2).toLowerCase();
+      if (!code) continue;
       if (TRANSLATIONS[code]) return code;
+      if (ALIASES[code]) return ALIASES[code];
+      if (code !== 'el') foreign = true;
     }
-    return DEFAULT_LANG;
+
+    // 3. A visitor whose browser speaks only languages we don't have
+    //    (Hungarian, Hebrew, Czech...) is better served by English than Greek.
+    return foreign ? 'en' : DEFAULT_LANG;
   }
 
   function t(key) {
@@ -1151,14 +1288,18 @@
     var dict = TRANSLATIONS[code];
 
     document.documentElement.lang = code;
-    document.title = t('meta.title');
+    // Pages pick their own title/description keys via <html data-i18n-meta="gallery">.
+    var metaNs = document.documentElement.getAttribute('data-i18n-meta');
+    var titleKey = metaNs ? metaNs + '.metaTitle' : 'meta.title';
+    var descKey = metaNs ? metaNs + '.metaDescription' : 'meta.description';
+    document.title = t(titleKey);
 
     var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute('content', t('meta.description'));
+    if (desc) desc.setAttribute('content', t(descKey));
     var ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', t('meta.title'));
+    if (ogTitle) ogTitle.setAttribute('content', t(titleKey));
     var ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute('content', t('meta.description'));
+    if (ogDesc) ogDesc.setAttribute('content', t(descKey));
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
       var key = el.getAttribute('data-i18n');
@@ -1176,7 +1317,6 @@
     var select = document.getElementById('lang-select');
     if (select) select.value = code;
 
-    try { localStorage.setItem('lang', code); } catch (e) { /* ignore */ }
   }
 
   function buildSwitcher() {
@@ -1188,7 +1328,10 @@
       opt.textContent = lang.name;
       select.appendChild(opt);
     });
-    select.addEventListener('change', function () { apply(select.value); });
+    select.addEventListener('change', function () {
+      apply(select.value);
+      try { localStorage.setItem('lang', select.value); } catch (e) { /* ignore */ }
+    });
   }
 
   buildSwitcher();
