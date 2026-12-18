@@ -4,5 +4,5 @@ services:
     image: komini-drywall:latest
     container_name: komini-drywall
     ports:
-      - "8080:80"
+      - "${DRYWALL_PORT:-8090}:80"
     restart: unless-stopped

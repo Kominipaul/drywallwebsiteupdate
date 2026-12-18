@@ -8,7 +8,7 @@ Static site (no build step): `index.html`, `gallery.html`, `style.css`, `assets/
 docker compose up -d --build
 ```
 
-Then open http://localhost:8080. Stop it with `docker compose down`.
+Then open http://localhost:8090. Stop it with `docker compose down`.
 
 ## Publish to drywall.komini.app (Cloudflare)
 
