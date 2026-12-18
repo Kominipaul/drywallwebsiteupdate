@@ -5,7 +5,7 @@
   <!-- viewport-fit=cover + CSS env() insets keep content clear of iOS notches/home bar -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="description" content="Η Komini Construction δημιουργεί ανθεκτικά εσωτερικά από γυψοσανίδα, οροφές και εξειδικευμένες κατασκευές σε όλη τη Μεσσηνία και την Πελοπόννησο." />
-  <meta name="theme-color" content="#1b1e1a" />
+  <meta name="theme-color" content="#23241a" />
   <title>Komini Construction | Γυψοσανίδες &amp; Εσωτερικές Διαμορφώσεις</title>
 
   <meta property="og:type" content="website" />
@@ -16,7 +16,7 @@
   <link rel="canonical" href="https://drywall.komini.app/" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b1e1a'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='20' font-weight='700' fill='%23d7ef65' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2323241a'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='20' font-weight='700' fill='%23cbb85a' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
 
   <!-- Fonts are self-hosted (see @font-face in style.css), so there is no
        render-blocking third-party stylesheet. Preload just the latin subsets
@@ -25,7 +25,7 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/space-grotesk-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans-latin.woff2" crossorigin />
   <!-- Preload the hero image the mobile layout will actually request (avoids a wasted round trip on LCP) -->
-  <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/project-office-600.webp 600w, assets/img/project-office-900.webp 900w, assets/img/project-office-1200.webp 1200w" imagesizes="100vw" />
+  <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/private-residence-4-400.webp 400w, assets/img/private-residence-4-800.webp 800w, assets/img/private-residence-4-1200.webp 1200w, assets/img/private-residence-4-1600.webp 1600w" imagesizes="(min-width: 64em) 50vw, 100vw" />
   <link href="style.css" rel="stylesheet" />
 
   <!-- Set the .js flag before first paint so reveal animations never cause a flash of hidden content -->
@@ -83,46 +83,56 @@
       <div class="hero-media" id="hero-media">
         <div class="hero-slide is-active">
           <picture>
-            <source type="image/webp" sizes="100vw"
-              srcset="assets/img/project-office-400.webp 400w, assets/img/project-office-600.webp 600w, assets/img/project-office-900.webp 900w, assets/img/project-office-1200.webp 1200w" />
-            <img src="assets/img/project-office-900.jpg" sizes="100vw"
-              srcset="assets/img/project-office-400.jpg 400w, assets/img/project-office-600.jpg 600w, assets/img/project-office-900.jpg 900w, assets/img/project-office-1200.jpg 1200w"
-              width="1200" height="960" fetchpriority="high" decoding="async"
+            <source type="image/webp" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/private-residence-4-400.webp 400w, assets/img/private-residence-4-800.webp 800w, assets/img/private-residence-4-1200.webp 1200w, assets/img/private-residence-4-1600.webp 1600w" />
+            <img src="assets/img/private-residence-4-800.jpg" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/private-residence-4-400.jpg 400w, assets/img/private-residence-4-800.jpg 800w, assets/img/private-residence-4-1200.jpg 1200w, assets/img/private-residence-4-1600.jpg 1600w"
+              width="1600" height="2133" fetchpriority="high" decoding="async"
               data-i18n-attr="alt:work.office.alt" alt="Καθαρό εσωτερικό φινίρισμα σε ιδιωτική κατοικία" />
           </picture>
         </div>
         <div class="hero-slide" aria-hidden="true">
           <picture>
-            <source type="image/webp" sizes="100vw"
-              srcset="assets/img/villa-kalamata-exterior-2-400.webp 400w, assets/img/villa-kalamata-exterior-2-800.webp 800w, assets/img/villa-kalamata-exterior-2-1200.webp 1200w, assets/img/villa-kalamata-exterior-2-1600.webp 1600w" />
-            <img src="assets/img/villa-kalamata-exterior-2-800.jpg" sizes="100vw"
-              srcset="assets/img/villa-kalamata-exterior-2-400.jpg 400w, assets/img/villa-kalamata-exterior-2-800.jpg 800w, assets/img/villa-kalamata-exterior-2-1200.jpg 1200w, assets/img/villa-kalamata-exterior-2-1600.jpg 1600w"
+            <source type="image/webp" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/alpha-bank-nafplio-10-400.webp 400w, assets/img/alpha-bank-nafplio-10-800.webp 800w, assets/img/alpha-bank-nafplio-10-1200.webp 1200w, assets/img/alpha-bank-nafplio-10-1600.webp 1600w" />
+            <img src="assets/img/alpha-bank-nafplio-10-800.jpg" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/alpha-bank-nafplio-10-400.jpg 400w, assets/img/alpha-bank-nafplio-10-800.jpg 800w, assets/img/alpha-bank-nafplio-10-1200.jpg 1200w, assets/img/alpha-bank-nafplio-10-1600.jpg 1600w"
               width="1600" height="1200" loading="lazy" decoding="async"
-              data-i18n-attr="alt:gallery.villaKalamataExterior2" alt="Βίλα, Καλαμάτα — ολοκληρωμένη εξωτερική όψη" />
+              data-i18n-attr="alt:gallery.groupAlphaNafplio" alt="Alpha Bank, Ναύπλιο" />
           </picture>
         </div>
         <div class="hero-slide" aria-hidden="true">
           <picture>
-            <source type="image/webp" sizes="100vw"
-              srcset="assets/img/project-hillside-villa-400.webp 400w, assets/img/project-hillside-villa-800.webp 800w, assets/img/project-hillside-villa-1200.webp 1200w, assets/img/project-hillside-villa-1600.webp 1600w" />
-            <img src="assets/img/project-hillside-villa-800.jpg" sizes="100vw"
-              srcset="assets/img/project-hillside-villa-400.jpg 400w, assets/img/project-hillside-villa-800.jpg 800w, assets/img/project-hillside-villa-1200.jpg 1200w, assets/img/project-hillside-villa-1600.jpg 1600w"
-              width="1600" height="1200" loading="lazy" decoding="async"
-              data-i18n-attr="alt:gallery.groupOther" alt="Επιπλέον έργα" />
+            <source type="image/webp" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/private-residence-5-400.webp 400w, assets/img/private-residence-5-800.webp 800w, assets/img/private-residence-5-1200.webp 1200w, assets/img/private-residence-5-1600.webp 1600w" />
+            <img src="assets/img/private-residence-5-800.jpg" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/private-residence-5-400.jpg 400w, assets/img/private-residence-5-800.jpg 800w, assets/img/private-residence-5-1200.jpg 1200w, assets/img/private-residence-5-1600.jpg 1600w"
+              width="1600" height="2133" loading="lazy" decoding="async"
+              data-i18n-attr="alt:work.office.alt" alt="Καθαρό εσωτερικό φινίρισμα σε ιδιωτική κατοικία" />
           </picture>
         </div>
-        <div class="hero-slide pos-bottom" aria-hidden="true">
+        <div class="hero-slide" aria-hidden="true">
           <picture>
-            <source type="image/webp" sizes="100vw"
-              srcset="assets/img/project-koroni-400.webp 400w, assets/img/project-koroni-600.webp 600w, assets/img/project-koroni-900.webp 900w, assets/img/project-koroni-1200.webp 1200w" />
-            <img src="assets/img/project-koroni-900.jpg" sizes="100vw"
-              srcset="assets/img/project-koroni-400.jpg 400w, assets/img/project-koroni-600.jpg 600w, assets/img/project-koroni-900.jpg 900w, assets/img/project-koroni-1200.jpg 1200w"
-              width="1200" height="960" loading="lazy" decoding="async"
-              data-i18n-attr="alt:work.koroni.alt" alt="Ολοκληρωμένο έργο εσωτερικής κατασκευής στην Κορώνη" />
+            <source type="image/webp" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/national-bank-kalamata-5-400.webp 400w, assets/img/national-bank-kalamata-5-800.webp 800w, assets/img/national-bank-kalamata-5-1200.webp 1200w, assets/img/national-bank-kalamata-5-1600.webp 1600w" />
+            <img src="assets/img/national-bank-kalamata-5-800.jpg" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/national-bank-kalamata-5-400.jpg 400w, assets/img/national-bank-kalamata-5-800.jpg 800w, assets/img/national-bank-kalamata-5-1200.jpg 1200w, assets/img/national-bank-kalamata-5-1600.jpg 1600w"
+              width="1600" height="2133" loading="lazy" decoding="async"
+              data-i18n-attr="alt:work.bank.alt" alt="Ανακαίνιση με γυψοσανίδα στο κατάστημα της Εθνικής Τράπεζας στην Καλαμάτα" />
+          </picture>
+        </div>
+        <div class="hero-slide" aria-hidden="true">
+          <picture>
+            <source type="image/webp" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/villa-interior-ceiling-2-400.webp 400w, assets/img/villa-interior-ceiling-2-800.webp 800w, assets/img/villa-interior-ceiling-2-1200.webp 1200w" />
+            <img src="assets/img/villa-interior-ceiling-2-800.jpg" sizes="(min-width: 64em) 50vw, 100vw"
+              srcset="assets/img/villa-interior-ceiling-2-400.jpg 400w, assets/img/villa-interior-ceiling-2-800.jpg 800w, assets/img/villa-interior-ceiling-2-1200.jpg 1200w"
+              width="1200" height="1600" loading="lazy" decoding="async"
+              data-i18n-attr="alt:hero.imgAlt" alt="Ολοκληρωμένος εσωτερικός χώρος με λεία κρεμαστή οροφή και χωνευτό φωτισμό" />
           </picture>
         </div>
       </div>
-      <div class="hero-dots" id="hero-dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span></div>
+      <div class="hero-dots" id="hero-dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span></div>
 
       <div class="hero-copy" data-reveal>
         <p class="eyebrow hero-eyebrow"><span data-i18n="hero.eyebrow">Γυψοσανίδα / οροφές / εσωτερικά</span> <span data-i18n="hero.since">Από το 1996</span></p>
