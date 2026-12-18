@@ -1,0 +1,14 @@
+// Cloudflare Workers static-assets deployment for drywall.komini.app.
+// Deploy with:  npx wrangler deploy
+{
+  "name": "komini-drywall",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "drywall.komini.app", "custom_domain": true }
+  ]
+}

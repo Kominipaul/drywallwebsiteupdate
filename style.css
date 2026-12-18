@@ -57,21 +57,21 @@
 @layer tokens {
   :root {
 
-    --ink:        #1b1e1a;
-    --ink-soft:   #2a2e27;
-    --paper:      #f6f6f1;
-    --soft:       #eaeae1;
+    --ink:        #23241a;
+    --ink-soft:   #33331f;
+    --paper:      #f7f4ea;
+    --soft:       #ece6d3;
 
-    --acid:       #d7ef65;
+    --acid:       #7f9640;
     --accent-ink: #4d6318;
     --accent-dim: #3c4d12;
 
-    --muted:        #5c5f57;
-    --on-dark:      #f7f7f2;
-    --on-dark-mute: #b9bdb1;
+    --muted:        #625f52;
+    --on-dark:      #f6f3e8;
+    --on-dark-mute: #c1bca8;
 
-    --line:        #d3d4c9;
-    --line-strong: #8b8e82;
+    --line:        #d9d2bd;
+    --line-strong: #8f8a74;
 
     --font-body:    "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -326,7 +326,7 @@
     position: fixed;
     inset: 0;
     z-index: 55;
-    background: rgb(12 14 11 / .55);
+    background: rgb(22 22 14 / .55);
     opacity: 0;
     transition: opacity .3s var(--ease);
   }
@@ -351,7 +351,7 @@
     transition: transform .2s var(--ease), box-shadow .2s var(--ease), filter .2s var(--ease);
   }
   .button span { font-size: 1.1rem; line-height: 1; }
-  .button-light { background: var(--acid); color: var(--ink); }
+  .button-light { background: var(--accent-ink); color: #fbfaf3; }
   .button-dark  { background: var(--ink);  color: var(--acid); width: 100%; }
   .button:active { transform: translateY(1px) scale(.995); }
 
@@ -378,9 +378,9 @@
     position: absolute; inset: 0;
     background: linear-gradient(0deg,
       var(--ink) 0%,
-      rgb(27 30 26 / .88) 22%,
-      rgb(27 30 26 / .32) 45%,
-      rgb(27 30 26 / .6) 75%,
+      rgb(35 36 26 / .88) 22%,
+      rgb(35 36 26 / .32) 45%,
+      rgb(35 36 26 / .6) 75%,
       var(--ink) 100%);
   }
   .hero-copy { position: relative; }
@@ -476,7 +476,7 @@
     inset: 0;
     z-index: 200;
 
-    background: rgb(10 11 9);
+    background: rgb(20 20 12);
   }
   .lightbox[hidden] { display: none; }
   .lightbox-dialog {
@@ -507,7 +507,7 @@
     position: absolute;
     inset: auto 3.5rem 0 3.5rem;
     padding: 3rem 0 1rem;
-    background: linear-gradient(0deg, rgb(10 11 9 / .85), transparent);
+    background: linear-gradient(0deg, rgb(20 20 12 / .85), transparent);
     color: var(--on-dark);
     font-size: var(--fs-sm);
     text-align: center;
@@ -532,7 +532,7 @@
     height: var(--tap);
     border: 0;
     border-radius: 50%;
-    background: rgb(27 30 26 / .8);
+    background: rgb(35 36 26 / .8);
     color: var(--on-dark);
     font-size: 1.1rem;
     cursor: pointer;
@@ -548,7 +548,7 @@
     height: var(--tap);
     border: 0;
     border-radius: 50%;
-    background: rgb(27 30 26 / .8);
+    background: rgb(35 36 26 / .8);
     color: var(--acid);
     font-size: 1.25rem;
     cursor: pointer;
@@ -605,8 +605,8 @@
     place-items: center;
     width: 3rem; height: 3rem;
     transform: translate(-50%, -50%);
-    background: var(--acid);
-    color: var(--ink);
+    background: var(--accent-ink);
+    color: #fbfaf3;
     border: 2px solid var(--ink);
     border-radius: 50%;
     font-size: 1.2rem;
@@ -616,7 +616,7 @@
     position: absolute;
     bottom: .75rem;
     z-index: 2;
-    background: rgb(27 30 26 / .82);
+    background: rgb(35 36 26 / .82);
     color: var(--on-dark);
     font-size: var(--fs-xs);
     font-weight: 700;
@@ -668,14 +668,14 @@
   .text-link span { color: var(--accent-ink); margin-left: .4rem; }
 
   .trust {
-    --eyebrow: var(--accent-dim);
-    background: var(--acid);
-    color: var(--ink);
+    --eyebrow: #d6dcbd;
+    background: var(--accent-ink);
+    color: var(--on-dark);
     padding-block: clamp(3.5rem, 8vw, 7rem);
     padding-inline: var(--pad-l) var(--pad-r);
   }
   .trust-grid { display: grid; gap: 1.25rem; margin: 2.5rem 0 3.5rem; }
-  .trust-item { border-left: 2px solid rgb(27 30 26 / .28); padding-left: 1rem; }
+  .trust-item { border-left: 2px solid rgb(255 255 255 / .3); padding-left: 1rem; }
   .trust-item dt {
     font-family: var(--font-display);
     font-size: clamp(2.25rem, 7vw, 4.5rem);
@@ -734,11 +734,13 @@
     transition: border-color .2s var(--ease);
   }
   .field textarea { min-height: 7rem; }
-  .field input::placeholder, .field textarea::placeholder { color: #7b7e75; }
+  .field input::placeholder, .field textarea::placeholder { color: #827d6a; }
   .field input:focus, .field textarea:focus { border-bottom-color: var(--accent-ink); border-bottom-width: 2px; }
   .field [aria-invalid="true"] { border-bottom-color: #a6301c; border-bottom-width: 2px; }
   .field-error { color: #8f2917; font-size: var(--fs-xs); font-weight: 700; }
   .form-note { color: var(--muted); font-size: var(--fs-xs); }
+  .form-direct { font-size: var(--fs-sm, 0.95rem); }
+  .form-direct a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
 
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
@@ -866,8 +868,8 @@
 
     .hero-media::after {
       background:
-        linear-gradient(90deg, var(--ink) 0%, rgb(27 30 26 / .35) 32%, transparent 60%),
-        linear-gradient(180deg, var(--ink) 0%, rgb(27 30 26 / .5) 8%, transparent 22%);
+        linear-gradient(90deg, var(--ink) 0%, rgb(35 36 26 / .35) 32%, transparent 60%),
+        linear-gradient(180deg, var(--ink) 0%, rgb(35 36 26 / .5) 8%, transparent 22%);
     }
     .hero-copy { grid-column: 1; grid-row: 1; align-self: center; }
 
@@ -930,6 +932,188 @@
   @media (hover: hover) and (pointer: fine) and (max-width: 63.99em) {
     .site-nav a:hover { color: var(--acid); padding-left: .6rem; }
   }
+}
+
+/* ============================================================================
+   Photo-first layer: full-bleed hero slideshow, home mosaic, masonry gallery.
+   Kept in its own block (same "components" layer, later in source) so it
+   overrides the earlier, smaller photo treatments without touching them.
+   ========================================================================= */
+@layer components {
+  /* ---- Hero: photo fills the whole section ---- */
+  .hero { min-height: min(100svh, 52rem); }
+  .hero-media {
+    inset: 0; width: auto; height: auto;
+    overflow: hidden;
+    /* The desktop hero is a grid whose old rule bottom-aligned this layer */
+    align-self: stretch; justify-self: stretch;
+  }
+  .hero-slide {
+    position: absolute; inset: 0;
+    opacity: 0;
+    transition: opacity 1.6s var(--ease);
+  }
+  .hero-slide.is-active { opacity: 1; }
+  .hero-slide picture, .hero-slide img { display: block; width: 100%; height: 100%; }
+  .hero-slide img {
+    object-fit: cover;
+    opacity: 1;
+    transform: scale(1.08);
+    transition: transform 9s linear;
+  }
+  .hero-slide.is-active img { transform: scale(1); }
+  .hero-slide.pos-bottom img { object-position: center 85%; }
+  .hero-media::after {
+    z-index: 1;
+    background:
+      linear-gradient(0deg, rgb(28 29 20 / .96) 0%, rgb(28 29 20 / .7) 34%, rgb(28 29 20 / .18) 62%, rgb(28 29 20 / .55) 100%);
+  }
+  .hero h1 { text-shadow: 0 2px 30px rgb(0 0 0 / .35); }
+
+  /* Phones: a portrait screen would crop the landscape photos too hard, so
+     the photo takes the top of the hero and fades into the copy below it. */
+  @media (max-width: 63.99em) {
+    .hero { min-height: min(100svh, 50rem); }
+    .hero-media { inset: 0 0 auto 0; height: 66%; }
+    .hero-media::after {
+      background: linear-gradient(0deg, var(--ink) 0%, rgb(28 29 20 / .55) 30%, transparent 60%, rgb(28 29 20 / .35) 100%);
+    }
+    .hero-dots { top: 1.25rem; bottom: auto; }
+  }
+  .hero-intro { color: #ece7d7; }
+
+  .hero-dots {
+    position: absolute;
+    right: var(--pad-r);
+    bottom: calc(2.6rem + env(safe-area-inset-bottom, 0px));
+    display: flex; gap: .4rem;
+  }
+  .hero-dots span {
+    width: 1.6rem; height: 3px; border-radius: 2px;
+    background: rgb(255 255 255 / .35);
+    transition: background .4s var(--ease), width .4s var(--ease);
+  }
+  .hero-dots span.is-active { background: var(--acid); width: 2.6rem; }
+
+  /* ---- Home: photo mosaic ---- */
+  .mosaic {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(9.5rem, 40vw, 15rem);
+    grid-auto-flow: dense;
+    gap: .6rem;
+    margin-top: 3rem;
+    padding: 0;
+  }
+  .mosaic-tile { position: relative; min-width: 0; border-radius: var(--r); overflow: hidden; background: var(--ink); }
+  .tile-feature { grid-column: span 2; grid-row: span 2; }
+  .tile-wide { grid-column: span 2; }
+
+  .mosaic-tile .gallery-item,
+  .mosaic-tile picture { position: relative; display: block; width: 100%; height: 100%; }
+  .mosaic-tile img {
+    display: block; width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform .9s var(--ease-out), opacity .4s var(--ease);
+  }
+  .tile-caption {
+    position: absolute; inset: auto 0 0 0;
+    display: grid; gap: .2rem;
+    padding: 3rem 1rem .9rem;
+    background: linear-gradient(180deg, transparent, rgb(22 22 14 / .78));
+    color: #fff;
+    text-align: left;
+    pointer-events: none;
+  }
+  .tile-meta {
+    color: var(--acid);
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+  .tile-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(.92rem, 1.25vw, 1.15rem);
+    line-height: 1.2;
+  }
+  .tile-feature .tile-title { font-size: clamp(1.1rem, 2vw, 1.6rem); }
+  .tile-feature .tile-caption { padding: 4rem 1.4rem 1.3rem; }
+  .mosaic-tile .gallery-item:focus-visible { outline: 3px solid var(--acid); outline-offset: -3px; }
+
+  @media (max-width: 35.99em) {
+    .mosaic-tile:not(.tile-feature):not(.tile-wide) .tile-meta { display: none; }
+    .mosaic-tile:not(.tile-feature):not(.tile-wide) .tile-caption { padding: 2rem .7rem .6rem; }
+  }
+  @media (min-width: 64em) {
+    .mosaic {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: clamp(12rem, 17vw, 16.5rem);
+      gap: .9rem;
+      margin-top: 4rem;
+    }
+  }
+
+  /* ---- Gallery page: masonry at true proportions ---- */
+  .gallery-grid {
+    list-style: none;
+    columns: 1;
+    column-gap: .9rem;
+    margin-top: 3rem;
+    padding: 0;
+  }
+  .gallery-grid .project-card {
+    position: relative;
+    break-inside: avoid;
+    margin-bottom: .9rem;
+    border-radius: var(--r);
+    overflow: hidden;
+    background: var(--ink);
+  }
+  .gallery-grid .project-card[hidden] { display: none; }
+  .gallery-grid .project-card img {
+    display: block;
+    width: 100%; height: auto;
+    aspect-ratio: auto;
+    border-radius: 0;
+    filter: none;
+    transition: transform .9s var(--ease-out);
+  }
+  .gallery-grid .project-meta {
+    position: absolute; inset: auto 0 0 0;
+    padding: 3.5rem 1rem 1rem;
+    background: linear-gradient(180deg, transparent, rgb(22 22 14 / .8));
+    pointer-events: none;
+  }
+  .gallery-grid .project-meta span { color: var(--acid); font-size: .68rem; }
+  .gallery-grid .project-meta h3 { color: #fff; font-size: clamp(.95rem, 1.2vw, 1.1rem); }
+  @media (min-width: 36em) { .gallery-grid { columns: 2; } }
+  @media (min-width: 64em) { .gallery-grid { columns: 3; margin-top: 4rem; } }
+
+  /* Photos at full colour everywhere */
+  .project-card img { filter: none; }
+
+  @media (hover: hover) and (pointer: fine) {
+    .mosaic-tile:hover img,
+    .gallery-grid .project-card:hover img { transform: scale(1.045); }
+    .project-card:hover img { filter: none; }
+    .gallery-grid .project-card:hover img { transform: scale(1.045); }
+  }
+
+  @media (min-width: 64em) {
+    .hero { min-height: min(100svh, 56rem); }
+    /* Desktop: the photos (mostly portrait) fill the right half, the copy sits on the left */
+    .hero-media { inset: 0 0 0 auto; width: 50%; height: auto; }
+    .hero-media::after {
+      background:
+        linear-gradient(90deg, var(--ink) 0%, rgb(28 29 20 / .45) 14%, transparent 38%),
+        linear-gradient(180deg, transparent 70%, rgb(28 29 20 / .55) 100%);
+    }
+    .hero-dots { bottom: clamp(3rem, 5vw, 4.5rem); }
+  }
+
 }
 
 @layer utilities {

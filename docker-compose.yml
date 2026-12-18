@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: komini-drywall:latest
+    container_name: komini-drywall
+    ports:
+      - "${DRYWALL_PORT:-8090}:80"
+    restart: unless-stopped

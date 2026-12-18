@@ -16,6 +16,7 @@
     { code: 'fr', name: 'Français' },
     { code: 'it', name: 'Italiano' },
     { code: 'nl', name: 'Nederlands' },
+    { code: 'sv', name: 'Svenska' },
     { code: 'pl', name: 'Polski' },
     { code: 'bg', name: 'Български' },
     { code: 'ro', name: 'Română' }
@@ -103,6 +104,7 @@
       'contact.errorMessage': 'Μία ή δύο προτάσεις είναι αρκετές.',
       'contact.submit': 'Αποστολή αιτήματος',
       'contact.formNote': 'Αυτό ανοίγει την εφαρμογή email σας με το αίτημα έτοιμο προς αποστολή.',
+      'contact.direct': 'Ή στείλτε μας απευθείας email:',
       'contact.honeypotThanks': 'Ευχαριστούμε — το αίτημά σας ελήφθη.',
       'contact.checkFields': 'Παρακαλούμε ελέγξτε τα επισημασμένα πεδία.',
       'contact.mailOpened': 'Η εφαρμογή email σας θα πρέπει να ανοίξει τώρα. Ευχαριστούμε.',
@@ -141,7 +143,14 @@
       'gallery.villaKalamataCeiling': 'Βίλα, Καλαμάτα — χωνευτός φωτισμός οροφής',
       'gallery.villaKalamataExterior1': 'Βίλα, Καλαμάτα — εξωτερικό επίχρισμα',
       'gallery.villaKalamataExterior2': 'Βίλα, Καλαμάτα — ολοκληρωμένη εξωτερική όψη',
-      'gallery.villaKalamataShell': 'Βίλα, Καλαμάτα — εξωτερική επένδυση κατά την επέκταση'
+      'gallery.villaKalamataShell': 'Βίλα, Καλαμάτα — εξωτερική επένδυση κατά την επέκταση',
+      'gallery.stoneHouseRoof': 'Πέτρινη κατοικία — ξύλινη στέγη κατά την κατασκευή',
+      'gallery.stoneHouseLoft': 'Πέτρινη κατοικία — σοφίτα με λευκά δοκάρια',
+      'gallery.stoneHouseKitchen': 'Πέτρινη κατοικία — κουζίνα κάτω από την ξύλινη στέγη',
+      'gallery.receptionCounter': 'Καμπύλος πάγκος υποδοχής από γυψοσανίδα',
+      'gallery.archVillaStairs': 'Βίλα με καμάρες — ελικοειδής σκάλα',
+      'gallery.archVillaView': 'Βίλα με καμάρες — δωμάτιο με θέα στη θάλασσα',
+      'gallery.archVillaArches': 'Βίλα με καμάρες — καμάρες από γυψοσανίδα'
     },
     en: {
       'meta.title': 'Komini Construction | Drywall & Interior Finishes',
@@ -224,6 +233,7 @@
       'contact.errorMessage': 'A sentence or two is plenty.',
       'contact.submit': 'Send enquiry',
       'contact.formNote': 'This opens your email app with the enquiry ready to send.',
+      'contact.direct': 'Or email us directly:',
       'contact.honeypotThanks': 'Thank you — your enquiry has been received.',
       'contact.checkFields': 'Please check the highlighted fields.',
       'contact.mailOpened': 'Your email app should open now. Thank you.',
@@ -262,7 +272,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — recessed ceiling lighting',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — exterior render',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — finished exterior',
-      'gallery.villaKalamataShell': 'Villa, Kalamata — exterior sheathing during an extension'
+      'gallery.villaKalamataShell': 'Villa, Kalamata — exterior sheathing during an extension',
+      'gallery.stoneHouseRoof': 'Stone house — timber roof during the build',
+      'gallery.stoneHouseLoft': 'Stone house — loft with white timber beams',
+      'gallery.stoneHouseKitchen': 'Stone house — kitchen under the timber roof',
+      'gallery.receptionCounter': 'Curved drywall reception desk',
+      'gallery.archVillaStairs': 'Villa with arches — spiral staircase',
+      'gallery.archVillaView': 'Villa with arches — room with a sea view',
+      'gallery.archVillaArches': 'Villa with arches — drywall archways'
     },
     de: {
       'meta.title': 'Komini Construction | Trockenbau & Innenausbau',
@@ -345,6 +362,7 @@
       'contact.errorMessage': 'Ein, zwei Sätze reichen völlig.',
       'contact.submit': 'Anfrage senden',
       'contact.formNote': 'Dies öffnet Ihre E-Mail-App mit der fertigen Anfrage.',
+      'contact.direct': 'Oder schreiben Sie uns direkt:',
       'contact.honeypotThanks': 'Danke — Ihre Anfrage wurde empfangen.',
       'contact.checkFields': 'Bitte überprüfen Sie die markierten Felder.',
       'contact.mailOpened': 'Ihre E-Mail-App sollte sich jetzt öffnen. Vielen Dank.',
@@ -383,7 +401,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — indirekte Deckenbeleuchtung',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — Außenputz',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — fertige Fassade',
-      'gallery.villaKalamataShell': 'Villa, Kalamata — Außenverkleidung während des Anbaus'
+      'gallery.villaKalamataShell': 'Villa, Kalamata — Außenverkleidung während des Anbaus',
+      'gallery.stoneHouseRoof': 'Steinhaus — Holzdach während der Bauphase',
+      'gallery.stoneHouseLoft': 'Steinhaus — Dachgeschoss mit weißen Holzbalken',
+      'gallery.stoneHouseKitchen': 'Steinhaus — Küche unter dem Holzdach',
+      'gallery.receptionCounter': 'Geschwungener Empfangstresen aus Trockenbau',
+      'gallery.archVillaStairs': 'Villa mit Bögen — Wendeltreppe',
+      'gallery.archVillaView': 'Villa mit Bögen — Zimmer mit Meerblick',
+      'gallery.archVillaArches': 'Villa mit Bögen — Rundbögen aus Trockenbau'
     },
     fr: {
       'meta.title': 'Komini Construction | Cloisons sèches & aménagements intérieurs',
@@ -466,6 +491,7 @@
       'contact.errorMessage': 'Une ou deux phrases suffisent.',
       'contact.submit': 'Envoyer la demande',
       'contact.formNote': 'Cela ouvre votre application email avec la demande prête à envoyer.',
+      'contact.direct': 'Ou écrivez-nous directement :',
       'contact.honeypotThanks': 'Merci — votre demande a été reçue.',
       'contact.checkFields': 'Merci de vérifier les champs signalés.',
       'contact.mailOpened': "Votre application email devrait s'ouvrir maintenant. Merci.",
@@ -504,7 +530,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — éclairage de plafond encastré',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — enduit extérieur',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — façade terminée',
-      'gallery.villaKalamataShell': "Villa, Kalamata — habillage extérieur pendant l'extension"
+      'gallery.villaKalamataShell': "Villa, Kalamata — habillage extérieur pendant l'extension",
+      'gallery.stoneHouseRoof': 'Maison en pierre — charpente bois pendant les travaux',
+      'gallery.stoneHouseLoft': 'Maison en pierre — combles aux poutres blanches',
+      'gallery.stoneHouseKitchen': 'Maison en pierre — cuisine sous la charpente',
+      'gallery.receptionCounter': 'Comptoir d’accueil courbe en plaque de plâtre',
+      'gallery.archVillaStairs': 'Villa à arcades — escalier en colimaçon',
+      'gallery.archVillaView': 'Villa à arcades — pièce avec vue sur la mer',
+      'gallery.archVillaArches': 'Villa à arcades — arches en plaque de plâtre'
     },
     it: {
       'meta.title': "Komini Construction | Cartongesso e finiture d'interni",
@@ -587,6 +620,7 @@
       'contact.errorMessage': 'Bastano una o due frasi.',
       'contact.submit': 'Invia richiesta',
       'contact.formNote': 'Questo apre la tua app email con la richiesta pronta per l’invio.',
+      'contact.direct': 'Oppure scrivici direttamente:',
       'contact.honeypotThanks': 'Grazie — la tua richiesta è stata ricevuta.',
       'contact.checkFields': 'Controlla i campi evidenziati, per favore.',
       'contact.mailOpened': 'La tua app email dovrebbe aprirsi ora. Grazie.',
@@ -625,7 +659,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — illuminazione a incasso nel controsoffitto',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — intonaco esterno',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — facciata completata',
-      'gallery.villaKalamataShell': "Villa, Kalamata — rivestimento esterno durante l'ampliamento"
+      'gallery.villaKalamataShell': "Villa, Kalamata — rivestimento esterno durante l'ampliamento",
+      'gallery.stoneHouseRoof': 'Casa in pietra — tetto in legno durante i lavori',
+      'gallery.stoneHouseLoft': 'Casa in pietra — soppalco con travi bianche',
+      'gallery.stoneHouseKitchen': 'Casa in pietra — cucina sotto il tetto in legno',
+      'gallery.receptionCounter': 'Bancone reception curvo in cartongesso',
+      'gallery.archVillaStairs': 'Villa con archi — scala a chiocciola',
+      'gallery.archVillaView': 'Villa con archi — stanza con vista mare',
+      'gallery.archVillaArches': 'Villa con archi — archi in cartongesso'
     },
     nl: {
       'meta.title': 'Komini Construction | Gipsplaten & interieurafwerking',
@@ -708,6 +749,7 @@
       'contact.errorMessage': 'Eén of twee zinnen zijn genoeg.',
       'contact.submit': 'Aanvraag versturen',
       'contact.formNote': 'Hiermee opent uw e-mailapp met de aanvraag klaar om te versturen.',
+      'contact.direct': 'Of mail ons direct:',
       'contact.honeypotThanks': 'Bedankt — uw aanvraag is ontvangen.',
       'contact.checkFields': 'Controleer de gemarkeerde velden.',
       'contact.mailOpened': 'Uw e-mailapp zou nu moeten openen. Bedankt.',
@@ -746,7 +788,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — inbouwverlichting in het plafond',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — gevelpleisterwerk',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — afgewerkte gevel',
-      'gallery.villaKalamataShell': 'Villa, Kalamata — buitenbeplating tijdens de uitbouw'
+      'gallery.villaKalamataShell': 'Villa, Kalamata — buitenbeplating tijdens de uitbouw',
+      'gallery.stoneHouseRoof': 'Stenen huis — houten dak tijdens de bouw',
+      'gallery.stoneHouseLoft': 'Stenen huis — zolder met witte houten balken',
+      'gallery.stoneHouseKitchen': 'Stenen huis — keuken onder het houten dak',
+      'gallery.receptionCounter': 'Gebogen receptiebalie van gipsplaat',
+      'gallery.archVillaStairs': 'Villa met bogen — wenteltrap',
+      'gallery.archVillaView': 'Villa met bogen — kamer met zeezicht',
+      'gallery.archVillaArches': 'Villa met bogen — bogen van gipsplaat'
     },
     pl: {
       'meta.title': 'Komini Construction | Płyty gipsowo-kartonowe i wykończenia wnętrz',
@@ -829,6 +878,7 @@
       'contact.errorMessage': 'Wystarczy jedno lub dwa zdania.',
       'contact.submit': 'Wyślij zapytanie',
       'contact.formNote': 'To otworzy Twoją aplikację e-mail z gotowym zapytaniem.',
+      'contact.direct': 'Lub napisz do nas bezpośrednio:',
       'contact.honeypotThanks': 'Dziękujemy — Twoje zapytanie zostało odebrane.',
       'contact.checkFields': 'Sprawdź proszę zaznaczone pola.',
       'contact.mailOpened': 'Twoja aplikacja e-mail powinna się teraz otworzyć. Dziękujemy.',
@@ -867,7 +917,14 @@
       'gallery.villaKalamataCeiling': 'Willa, Kalamata — oświetlenie wpuszczane w suficie',
       'gallery.villaKalamataExterior1': 'Willa, Kalamata — tynk elewacyjny',
       'gallery.villaKalamataExterior2': 'Willa, Kalamata — wykończona elewacja',
-      'gallery.villaKalamataShell': 'Willa, Kalamata — okładzina zewnętrzna podczas rozbudowy'
+      'gallery.villaKalamataShell': 'Willa, Kalamata — okładzina zewnętrzna podczas rozbudowy',
+      'gallery.stoneHouseRoof': 'Kamienny dom — drewniany dach w trakcie budowy',
+      'gallery.stoneHouseLoft': 'Kamienny dom — poddasze z białymi belkami',
+      'gallery.stoneHouseKitchen': 'Kamienny dom — kuchnia pod drewnianym dachem',
+      'gallery.receptionCounter': 'Zaokrąglona lada recepcyjna z płyt g-k',
+      'gallery.archVillaStairs': 'Willa z łukami — kręcone schody',
+      'gallery.archVillaView': 'Willa z łukami — pokój z widokiem na morze',
+      'gallery.archVillaArches': 'Willa z łukami — łuki z płyt g-k'
     },
     bg: {
       'meta.title': 'Komini Construction | Гипсокартон и довършителни работи',
@@ -950,6 +1007,7 @@
       'contact.errorMessage': 'Едно или две изречения са достатъчни.',
       'contact.submit': 'Изпрати запитване',
       'contact.formNote': 'Това ще отвори вашето имейл приложение с готово запитване.',
+      'contact.direct': 'Или ни пишете директно:',
       'contact.honeypotThanks': 'Благодарим — вашето запитване беше получено.',
       'contact.checkFields': 'Моля, проверете отбелязаните полета.',
       'contact.mailOpened': 'Вашето имейл приложение трябва да се отвори сега. Благодарим ви.',
@@ -988,7 +1046,143 @@
       'gallery.villaKalamataCeiling': 'Вила, Каламата — вградено осветление в тавана',
       'gallery.villaKalamataExterior1': 'Вила, Каламата — външна мазилка',
       'gallery.villaKalamataExterior2': 'Вила, Каламата — завършена фасада',
-      'gallery.villaKalamataShell': 'Вила, Каламата — външна облицовка по време на пристрояване'
+      'gallery.villaKalamataShell': 'Вила, Каламата — външна облицовка по време на пристрояване',
+      'gallery.stoneHouseRoof': 'Каменна къща — дървен покрив по време на строежа',
+      'gallery.stoneHouseLoft': 'Каменна къща — таван с бели греди',
+      'gallery.stoneHouseKitchen': 'Каменна къща — кухня под дървения покрив',
+      'gallery.receptionCounter': 'Извит рецепционен плот от гипсокартон',
+      'gallery.archVillaStairs': 'Вила с арки — вито стълбище',
+      'gallery.archVillaView': 'Вила с арки — стая с изглед към морето',
+      'gallery.archVillaArches': 'Вила с арки — арки от гипсокартон'
+    },
+    sv: {
+      'meta.title': 'Komini Construction | Gipsskivor & Interiörer',
+      'meta.description': 'Komini Construction skapar hållbara interiörer i gips, undertak och specialbyggen i hela Messinien och på Peloponnesos.',
+      'skip.link': 'Hoppa till innehållet',
+      'brand.ariaHome': 'Komini Construction — startsida',
+      'brand.ariaTop': 'Komini Construction — till toppen',
+      'nav.services': 'Tjänster',
+      'nav.projects': 'Projekt',
+      'nav.about': 'Om oss',
+      'nav.cta': 'Starta ett projekt',
+      'nav.openMenu': 'Öppna menyn',
+      'nav.closeMenu': 'Stäng menyn',
+      'nav.menuLabel': 'Meny',
+      'hero.eyebrow': 'Gips / undertak / interiörer',
+      'hero.since': 'Sedan 1996',
+      'hero.title': 'Rum byggda<br /><em>för att hålla.</em>',
+      'hero.intro': 'Noggrant gipsarbete för hem, företag och offentliga miljöer i hela Messinien och på Peloponnesos.',
+      'hero.cta': 'Se våra projekt',
+      'hero.imgAlt': 'En färdig interiör med slätt undertak och infällda spotlights',
+      'hero.note': 'Byggt med omsorg. Färdigt med precision.',
+      'services.eyebrow': 'Vad vi gör',
+      'services.title': 'Ett team.<br /><em>Varje lager.</em>',
+      'services.s1.title': 'Gipssystem',
+      'services.s1.body': 'Innerväggar, väggbeklädnader och ljudisolering – rent monterat och byggt för vardagen.',
+      'services.s2.title': 'Undertak &amp; detaljer',
+      'services.s2.body': 'Undertak, kurvor och specialformer som gör att arkitekturen känns genomtänkt.',
+      'services.s3.title': 'Renovering',
+      'services.s3.body': 'Pålitliga interiöra uppgraderingar för bostäder, butiker, banker, kontor och offentliga byggnader.',
+      'work.eyebrow': 'Utvalda projekt',
+      'work.title': 'Arbete som<br /><em>talar tyst.</em>',
+      'work.lede': 'Från ett enda rum till en hel kommersiell interiör är standarden densamma: genomtänkta detaljer, ärliga material och en finish som håller.',
+      'work.bank.meta': 'Kommersiellt / Kalamata',
+      'work.bank.title': 'National Bank',
+      'work.bank.alt': 'Gipsrenovering i National Banks kontor i Kalamata',
+      'work.villa.meta': 'Bostad / Messinien',
+      'work.villa.title': 'Oval Villa',
+      'work.villa.alt': 'Specialbyggd böjd gipsdetalj i Oval Villa',
+      'work.office.meta': 'Bostad / Peloponnesos',
+      'work.office.title': 'Privat bostad',
+      'work.office.alt': 'Ren interiör finish i en privat bostad',
+      'gallery.groupAlphaNafplio': 'Alpha Bank, Nafplio',
+      'gallery.groupAlphaTripoli': 'Alpha Bank, Tripoli',
+      'gallery.groupHome': 'Renovering av familjehem',
+      'gallery.groupStoneVilla': 'Stenvilla',
+      'gallery.groupOther': 'Fler projekt',
+      'work.koroni.meta': 'Specialbygge / Koroni',
+      'work.koroni.title': 'Gjort för att leva i',
+      'work.koroni.alt': 'Färdigt interiört byggprojekt i Koroni',
+      'compare.eyebrow': 'Skillnaden sitter i detaljerna',
+      'compare.title': 'Före möter<br /><em>efter.</em>',
+      'compare.lede': 'Bra gipsarbete förändrar hur ett rum känns. Dra i reglaget – eller använd piltangenterna – för att se förvandlingen.',
+      'compare.beforeAlt': 'Före: ett nakent stenskal med synlig takstol i trä',
+      'compare.afterAlt': 'Efter: samma rum med färdigt undertak och infällda spotlights',
+      'compare.handleAria': 'Visa efter-bilden',
+      'compare.labelBefore': 'Före',
+      'compare.labelAfter': 'Efter',
+      'compare.valuetext': '{n}% visas',
+      'about.stampLabel': 'års<br />hantverk',
+      'about.eyebrow': 'Människorna bakom väggarna',
+      'about.title': 'Byggt i<br /><em>Messinien.</em>',
+      'about.p1': 'Komini Construction har format interiörer sedan 1996. Vi arbetar med husägare, företag och offentliga verksamheter för att förvandla ritningar till hållbara, färdiga rum.',
+      'about.p2': 'Bland våra projekt finns Alpha Bank, National Bank, Piraeus Bank, Kalamatas kommunala teater, kontor och villor över hela Peloponnesos.',
+      'about.cta': 'Prata med teamet',
+      'trust.eyebrow': 'Byggt på förtroende',
+      'trust.item1': 'års erfarenhet',
+      'trust.item2': 'typer av miljöer',
+      'trust.item3': 'omsorg i finishen',
+      'trust.quote': '”Vi lägger samma omsorg i varje projekt, oavsett om det är ett familjehem eller en offentlig byggnad.”',
+      'contact.eyebrow': 'Låt oss bygga något bra',
+      'contact.title': 'Har du ett projekt<br /><em>på gång?</em>',
+      'contact.lede': 'Berätta lite om det så hör vi av oss.',
+      'contact.labelName': 'Namn',
+      'contact.placeholderName': 'Ditt namn',
+      'contact.errorName': 'Skriv ditt namn.',
+      'contact.labelEmail': 'E-post',
+      'contact.errorEmail': 'Ange en giltig e-postadress.',
+      'contact.labelMessage': 'Vad bygger du?',
+      'contact.placeholderMessage': 'Ett hem, kontor, en renovering...',
+      'contact.errorMessage': 'En eller två meningar räcker.',
+      'contact.submit': 'Skicka förfrågan',
+      'contact.formNote': 'Detta öppnar din e-postapp med förfrågan klar att skicka.',
+      'contact.direct': 'Eller mejla oss direkt:',
+      'contact.honeypotThanks': 'Tack – vi har tagit emot din förfrågan.',
+      'contact.checkFields': 'Kontrollera de markerade fälten.',
+      'contact.mailOpened': 'Din e-postapp bör öppnas nu. Tack.',
+      'contact.mailSubject': 'Projektförfrågan från {name}',
+      'contact.mailBodyName': 'Namn:',
+      'contact.mailBodyEmail': 'E-post:',
+      'footer.tagline': 'Gips och interiöra finishar<br />Messinien / Peloponnesos / Grekland',
+      'footer.cta': 'Starta en konversation',
+      'lang.label': 'Språk',
+      'nav.gallery': 'Galleri',
+      'work.viewGallery': 'Se hela galleriet',
+      'gallery.metaTitle': 'Projektgalleri | Komini Construction',
+      'gallery.metaDescription': 'Alla Komini Constructions projekt i ett galleri – gips, undertak och interiöra finishar i hela Messinien och på Peloponnesos.',
+      'gallery.eyebrow': 'Hela bilden',
+      'gallery.title': 'Varje projekt.<br /><em>Allt på ett ställe.</em>',
+      'gallery.lede': 'Bläddra bland allt – filtrera efter typ av miljö, eller klicka på ett foto för att se det större.',
+      'filter.groupLabel': 'Filtrera efter kategori',
+      'filter.all': 'Alla',
+      'filter.commercial': 'Kommersiellt',
+      'filter.residential': 'Bostäder',
+      'filter.professional': 'Yrkeslokaler',
+      'filter.custom': 'Specialbyggen',
+      'lightbox.close': 'Stäng',
+      'lightbox.prev': 'Föregående foto',
+      'lightbox.next': 'Nästa foto',
+      'lightbox.counter': '{current} av {total}',
+      'gallery.alphaBank1': 'Alpha Bank-kontor, Nafplio – montering av undertak',
+      'gallery.alphaBank2': 'Alpha Bank-kontor, Nafplio – takraster och belysning',
+      'gallery.bathroom': 'Fuktbeständig gipsvägg, badrumsrenovering',
+      'gallery.retail': 'Specialbyggd disk i gips för en butik',
+      'gallery.villaInterior1': 'Villainteriör – färdigt tak med havsutsikt',
+      'gallery.villaInterior2': 'Villainteriör – inbyggd förvaringsnisch',
+      'gallery.villaInterior3': 'Villainteriör – eldstadsomfattning i gips',
+      'gallery.villaInterior4': 'Villainteriör – takstomme i köket',
+      'gallery.villaKitchen': 'Villa – inbyggda köksbänkar och hyllor',
+      'gallery.villaKalamataCeiling': 'Villa, Kalamata – infälld takbelysning',
+      'gallery.villaKalamataExterior1': 'Villa, Kalamata – utvändig puts',
+      'gallery.villaKalamataExterior2': 'Villa, Kalamata – färdig fasad',
+      'gallery.villaKalamataShell': 'Villa, Kalamata – utvändig beklädnad under en tillbyggnad',
+      'gallery.stoneHouseRoof': 'Stenhus — trätak under bygget',
+      'gallery.stoneHouseLoft': 'Stenhus — vindsvåning med vita takbjälkar',
+      'gallery.stoneHouseKitchen': 'Stenhus — kök under trätaket',
+      'gallery.receptionCounter': 'Svängd receptionsdisk i gips',
+      'gallery.archVillaStairs': 'Villa med valv — spiraltrappa',
+      'gallery.archVillaView': 'Villa med valv — rum med havsutsikt',
+      'gallery.archVillaArches': 'Villa med valv — valvbågar i gips'
     },
     ro: {
       'meta.title': 'Komini Construction | Gips-carton și finisaje interioare',
@@ -1071,6 +1265,7 @@
       'contact.errorMessage': 'O propoziție sau două sunt suficiente.',
       'contact.submit': 'Trimite cererea',
       'contact.formNote': 'Aceasta va deschide aplicația dvs. de email cu cererea pregătită pentru trimitere.',
+      'contact.direct': 'Sau scrieți-ne direct:',
       'contact.honeypotThanks': 'Mulțumim — cererea dvs. a fost primită.',
       'contact.checkFields': 'Vă rugăm să verificați câmpurile evidențiate.',
       'contact.mailOpened': 'Aplicația dvs. de email ar trebui să se deschidă acum. Mulțumim.',
@@ -1109,26 +1304,47 @@
       'gallery.villaKalamataCeiling': 'Vilă, Kalamata — iluminat încastrat în tavan',
       'gallery.villaKalamataExterior1': 'Vilă, Kalamata — tencuială exterioară',
       'gallery.villaKalamataExterior2': 'Vilă, Kalamata — fațadă finalizată',
-      'gallery.villaKalamataShell': 'Vilă, Kalamata — placare exterioară în timpul extinderii'
+      'gallery.villaKalamataShell': 'Vilă, Kalamata — placare exterioară în timpul extinderii',
+      'gallery.stoneHouseRoof': 'Casă din piatră — acoperiș din lemn în timpul lucrărilor',
+      'gallery.stoneHouseLoft': 'Casă din piatră — mansardă cu grinzi albe',
+      'gallery.stoneHouseKitchen': 'Casă din piatră — bucătărie sub acoperișul din lemn',
+      'gallery.receptionCounter': 'Recepție curbată din gips-carton',
+      'gallery.archVillaStairs': 'Vilă cu arcade — scară în spirală',
+      'gallery.archVillaView': 'Vilă cu arcade — cameră cu vedere la mare',
+      'gallery.archVillaArches': 'Vilă cu arcade — arcade din gips-carton'
     }
   };
 
   var DEFAULT_LANG = 'el';
   var current = DEFAULT_LANG;
 
+  // Browser languages that have no dictionary of their own but whose
+  // speakers usually read one we do have (Norwegian/Danish → Swedish,
+  // Austrian/Swiss German is already "de-*", Flemish is "nl-BE").
+  var ALIASES = { nb: 'sv', nn: 'sv', no: 'sv', da: 'sv' };
+
   function detect() {
+    // 1. A language the visitor picked themselves always wins.
     try {
       var saved = localStorage.getItem('lang');
       if (saved && TRANSLATIONS[saved]) return saved;
     } catch (e) { /* private mode / storage blocked — fall through */ }
 
+    // 2. Otherwise follow the browser's preferred languages, in order.
     var candidates = (navigator.languages && navigator.languages.length)
       ? navigator.languages : [navigator.language || ''];
+    var foreign = false;
     for (var i = 0; i < candidates.length; i++) {
       var code = String(candidates[i]).slice(0, 2).toLowerCase();
+      if (!code) continue;
       if (TRANSLATIONS[code]) return code;
+      if (ALIASES[code]) return ALIASES[code];
+      if (code !== 'el') foreign = true;
     }
-    return DEFAULT_LANG;
+
+    // 3. A visitor whose browser speaks only languages we don't have
+    //    (Hungarian, Hebrew, Czech...) is better served by English than Greek.
+    return foreign ? 'en' : DEFAULT_LANG;
   }
 
   function t(key) {
@@ -1142,14 +1358,18 @@
     var dict = TRANSLATIONS[code];
 
     document.documentElement.lang = code;
-    document.title = t('meta.title');
+    // Pages pick their own title/description keys via <html data-i18n-meta="gallery">.
+    var metaNs = document.documentElement.getAttribute('data-i18n-meta');
+    var titleKey = metaNs ? metaNs + '.metaTitle' : 'meta.title';
+    var descKey = metaNs ? metaNs + '.metaDescription' : 'meta.description';
+    document.title = t(titleKey);
 
     var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute('content', t('meta.description'));
+    if (desc) desc.setAttribute('content', t(descKey));
     var ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', t('meta.title'));
+    if (ogTitle) ogTitle.setAttribute('content', t(titleKey));
     var ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute('content', t('meta.description'));
+    if (ogDesc) ogDesc.setAttribute('content', t(descKey));
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
       var key = el.getAttribute('data-i18n');
@@ -1167,7 +1387,6 @@
     var select = document.getElementById('lang-select');
     if (select) select.value = code;
 
-    try { localStorage.setItem('lang', code); } catch (e) { /* ignore */ }
   }
 
   function buildSwitcher() {
@@ -1179,7 +1398,10 @@
       opt.textContent = lang.name;
       select.appendChild(opt);
     });
-    select.addEventListener('change', function () { apply(select.value); });
+    select.addEventListener('change', function () {
+      apply(select.value);
+      try { localStorage.setItem('lang', select.value); } catch (e) { /* ignore */ }
+    });
   }
 
   buildSwitcher();

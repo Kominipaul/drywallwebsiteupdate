@@ -307,4 +307,33 @@
       note.textContent = t('contact.mailOpened');
     });
   })();
+  /* ------------------------------------------------------------------ */
+  /* Hero slideshow: slow crossfade between project photos.             */
+  /* Stays on the first photo for reduced-motion users and pauses       */
+  /* while the tab is hidden.                                           */
+  /* ------------------------------------------------------------------ */
+  (function heroSlides() {
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.hero-slide'));
+    var dots = Array.prototype.slice.call(document.querySelectorAll('#hero-dots span'));
+    if (slides.length < 2) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var current = 0;
+    var timer = null;
+
+    function go(next) {
+      slides[current].classList.remove('is-active');
+      slides[current].setAttribute('aria-hidden', 'true');
+      if (dots[current]) dots[current].classList.remove('is-active');
+      current = next % slides.length;
+      slides[current].classList.add('is-active');
+      slides[current].removeAttribute('aria-hidden');
+      if (dots[current]) dots[current].classList.add('is-active');
+    }
+    function start() { if (!timer) timer = setInterval(function () { go(current + 1); }, 6500); }
+    function stop() { clearInterval(timer); timer = null; }
+
+    document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+    start();
+  })();
 })();
