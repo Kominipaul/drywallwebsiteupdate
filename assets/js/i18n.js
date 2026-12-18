@@ -143,7 +143,14 @@
       'gallery.villaKalamataCeiling': 'Βίλα, Καλαμάτα — χωνευτός φωτισμός οροφής',
       'gallery.villaKalamataExterior1': 'Βίλα, Καλαμάτα — εξωτερικό επίχρισμα',
       'gallery.villaKalamataExterior2': 'Βίλα, Καλαμάτα — ολοκληρωμένη εξωτερική όψη',
-      'gallery.villaKalamataShell': 'Βίλα, Καλαμάτα — εξωτερική επένδυση κατά την επέκταση'
+      'gallery.villaKalamataShell': 'Βίλα, Καλαμάτα — εξωτερική επένδυση κατά την επέκταση',
+      'gallery.stoneHouseRoof': 'Πέτρινη κατοικία — ξύλινη στέγη κατά την κατασκευή',
+      'gallery.stoneHouseLoft': 'Πέτρινη κατοικία — σοφίτα με λευκά δοκάρια',
+      'gallery.stoneHouseKitchen': 'Πέτρινη κατοικία — κουζίνα κάτω από την ξύλινη στέγη',
+      'gallery.receptionCounter': 'Καμπύλος πάγκος υποδοχής από γυψοσανίδα',
+      'gallery.archVillaStairs': 'Βίλα με καμάρες — ελικοειδής σκάλα',
+      'gallery.archVillaView': 'Βίλα με καμάρες — δωμάτιο με θέα στη θάλασσα',
+      'gallery.archVillaArches': 'Βίλα με καμάρες — καμάρες από γυψοσανίδα'
     },
     en: {
       'meta.title': 'Komini Construction | Drywall & Interior Finishes',
@@ -265,7 +272,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — recessed ceiling lighting',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — exterior render',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — finished exterior',
-      'gallery.villaKalamataShell': 'Villa, Kalamata — exterior sheathing during an extension'
+      'gallery.villaKalamataShell': 'Villa, Kalamata — exterior sheathing during an extension',
+      'gallery.stoneHouseRoof': 'Stone house — timber roof during the build',
+      'gallery.stoneHouseLoft': 'Stone house — loft with white timber beams',
+      'gallery.stoneHouseKitchen': 'Stone house — kitchen under the timber roof',
+      'gallery.receptionCounter': 'Curved drywall reception desk',
+      'gallery.archVillaStairs': 'Villa with arches — spiral staircase',
+      'gallery.archVillaView': 'Villa with arches — room with a sea view',
+      'gallery.archVillaArches': 'Villa with arches — drywall archways'
     },
     de: {
       'meta.title': 'Komini Construction | Trockenbau & Innenausbau',
@@ -387,7 +401,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — indirekte Deckenbeleuchtung',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — Außenputz',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — fertige Fassade',
-      'gallery.villaKalamataShell': 'Villa, Kalamata — Außenverkleidung während des Anbaus'
+      'gallery.villaKalamataShell': 'Villa, Kalamata — Außenverkleidung während des Anbaus',
+      'gallery.stoneHouseRoof': 'Steinhaus — Holzdach während der Bauphase',
+      'gallery.stoneHouseLoft': 'Steinhaus — Dachgeschoss mit weißen Holzbalken',
+      'gallery.stoneHouseKitchen': 'Steinhaus — Küche unter dem Holzdach',
+      'gallery.receptionCounter': 'Geschwungener Empfangstresen aus Trockenbau',
+      'gallery.archVillaStairs': 'Villa mit Bögen — Wendeltreppe',
+      'gallery.archVillaView': 'Villa mit Bögen — Zimmer mit Meerblick',
+      'gallery.archVillaArches': 'Villa mit Bögen — Rundbögen aus Trockenbau'
     },
     fr: {
       'meta.title': 'Komini Construction | Cloisons sèches & aménagements intérieurs',
@@ -509,7 +530,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — éclairage de plafond encastré',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — enduit extérieur',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — façade terminée',
-      'gallery.villaKalamataShell': "Villa, Kalamata — habillage extérieur pendant l'extension"
+      'gallery.villaKalamataShell': "Villa, Kalamata — habillage extérieur pendant l'extension",
+      'gallery.stoneHouseRoof': 'Maison en pierre — charpente bois pendant les travaux',
+      'gallery.stoneHouseLoft': 'Maison en pierre — combles aux poutres blanches',
+      'gallery.stoneHouseKitchen': 'Maison en pierre — cuisine sous la charpente',
+      'gallery.receptionCounter': 'Comptoir d’accueil courbe en plaque de plâtre',
+      'gallery.archVillaStairs': 'Villa à arcades — escalier en colimaçon',
+      'gallery.archVillaView': 'Villa à arcades — pièce avec vue sur la mer',
+      'gallery.archVillaArches': 'Villa à arcades — arches en plaque de plâtre'
     },
     it: {
       'meta.title': "Komini Construction | Cartongesso e finiture d'interni",
@@ -631,7 +659,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — illuminazione a incasso nel controsoffitto',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — intonaco esterno',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — facciata completata',
-      'gallery.villaKalamataShell': "Villa, Kalamata — rivestimento esterno durante l'ampliamento"
+      'gallery.villaKalamataShell': "Villa, Kalamata — rivestimento esterno durante l'ampliamento",
+      'gallery.stoneHouseRoof': 'Casa in pietra — tetto in legno durante i lavori',
+      'gallery.stoneHouseLoft': 'Casa in pietra — soppalco con travi bianche',
+      'gallery.stoneHouseKitchen': 'Casa in pietra — cucina sotto il tetto in legno',
+      'gallery.receptionCounter': 'Bancone reception curvo in cartongesso',
+      'gallery.archVillaStairs': 'Villa con archi — scala a chiocciola',
+      'gallery.archVillaView': 'Villa con archi — stanza con vista mare',
+      'gallery.archVillaArches': 'Villa con archi — archi in cartongesso'
     },
     nl: {
       'meta.title': 'Komini Construction | Gipsplaten & interieurafwerking',
@@ -753,7 +788,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata — inbouwverlichting in het plafond',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata — gevelpleisterwerk',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata — afgewerkte gevel',
-      'gallery.villaKalamataShell': 'Villa, Kalamata — buitenbeplating tijdens de uitbouw'
+      'gallery.villaKalamataShell': 'Villa, Kalamata — buitenbeplating tijdens de uitbouw',
+      'gallery.stoneHouseRoof': 'Stenen huis — houten dak tijdens de bouw',
+      'gallery.stoneHouseLoft': 'Stenen huis — zolder met witte houten balken',
+      'gallery.stoneHouseKitchen': 'Stenen huis — keuken onder het houten dak',
+      'gallery.receptionCounter': 'Gebogen receptiebalie van gipsplaat',
+      'gallery.archVillaStairs': 'Villa met bogen — wenteltrap',
+      'gallery.archVillaView': 'Villa met bogen — kamer met zeezicht',
+      'gallery.archVillaArches': 'Villa met bogen — bogen van gipsplaat'
     },
     pl: {
       'meta.title': 'Komini Construction | Płyty gipsowo-kartonowe i wykończenia wnętrz',
@@ -875,7 +917,14 @@
       'gallery.villaKalamataCeiling': 'Willa, Kalamata — oświetlenie wpuszczane w suficie',
       'gallery.villaKalamataExterior1': 'Willa, Kalamata — tynk elewacyjny',
       'gallery.villaKalamataExterior2': 'Willa, Kalamata — wykończona elewacja',
-      'gallery.villaKalamataShell': 'Willa, Kalamata — okładzina zewnętrzna podczas rozbudowy'
+      'gallery.villaKalamataShell': 'Willa, Kalamata — okładzina zewnętrzna podczas rozbudowy',
+      'gallery.stoneHouseRoof': 'Kamienny dom — drewniany dach w trakcie budowy',
+      'gallery.stoneHouseLoft': 'Kamienny dom — poddasze z białymi belkami',
+      'gallery.stoneHouseKitchen': 'Kamienny dom — kuchnia pod drewnianym dachem',
+      'gallery.receptionCounter': 'Zaokrąglona lada recepcyjna z płyt g-k',
+      'gallery.archVillaStairs': 'Willa z łukami — kręcone schody',
+      'gallery.archVillaView': 'Willa z łukami — pokój z widokiem na morze',
+      'gallery.archVillaArches': 'Willa z łukami — łuki z płyt g-k'
     },
     bg: {
       'meta.title': 'Komini Construction | Гипсокартон и довършителни работи',
@@ -997,7 +1046,14 @@
       'gallery.villaKalamataCeiling': 'Вила, Каламата — вградено осветление в тавана',
       'gallery.villaKalamataExterior1': 'Вила, Каламата — външна мазилка',
       'gallery.villaKalamataExterior2': 'Вила, Каламата — завършена фасада',
-      'gallery.villaKalamataShell': 'Вила, Каламата — външна облицовка по време на пристрояване'
+      'gallery.villaKalamataShell': 'Вила, Каламата — външна облицовка по време на пристрояване',
+      'gallery.stoneHouseRoof': 'Каменна къща — дървен покрив по време на строежа',
+      'gallery.stoneHouseLoft': 'Каменна къща — таван с бели греди',
+      'gallery.stoneHouseKitchen': 'Каменна къща — кухня под дървения покрив',
+      'gallery.receptionCounter': 'Извит рецепционен плот от гипсокартон',
+      'gallery.archVillaStairs': 'Вила с арки — вито стълбище',
+      'gallery.archVillaView': 'Вила с арки — стая с изглед към морето',
+      'gallery.archVillaArches': 'Вила с арки — арки от гипсокартон'
     },
     sv: {
       'meta.title': 'Komini Construction | Gipsskivor & Interiörer',
@@ -1119,7 +1175,14 @@
       'gallery.villaKalamataCeiling': 'Villa, Kalamata – infälld takbelysning',
       'gallery.villaKalamataExterior1': 'Villa, Kalamata – utvändig puts',
       'gallery.villaKalamataExterior2': 'Villa, Kalamata – färdig fasad',
-      'gallery.villaKalamataShell': 'Villa, Kalamata – utvändig beklädnad under en tillbyggnad'
+      'gallery.villaKalamataShell': 'Villa, Kalamata – utvändig beklädnad under en tillbyggnad',
+      'gallery.stoneHouseRoof': 'Stenhus — trätak under bygget',
+      'gallery.stoneHouseLoft': 'Stenhus — vindsvåning med vita takbjälkar',
+      'gallery.stoneHouseKitchen': 'Stenhus — kök under trätaket',
+      'gallery.receptionCounter': 'Svängd receptionsdisk i gips',
+      'gallery.archVillaStairs': 'Villa med valv — spiraltrappa',
+      'gallery.archVillaView': 'Villa med valv — rum med havsutsikt',
+      'gallery.archVillaArches': 'Villa med valv — valvbågar i gips'
     },
     ro: {
       'meta.title': 'Komini Construction | Gips-carton și finisaje interioare',
@@ -1241,7 +1304,14 @@
       'gallery.villaKalamataCeiling': 'Vilă, Kalamata — iluminat încastrat în tavan',
       'gallery.villaKalamataExterior1': 'Vilă, Kalamata — tencuială exterioară',
       'gallery.villaKalamataExterior2': 'Vilă, Kalamata — fațadă finalizată',
-      'gallery.villaKalamataShell': 'Vilă, Kalamata — placare exterioară în timpul extinderii'
+      'gallery.villaKalamataShell': 'Vilă, Kalamata — placare exterioară în timpul extinderii',
+      'gallery.stoneHouseRoof': 'Casă din piatră — acoperiș din lemn în timpul lucrărilor',
+      'gallery.stoneHouseLoft': 'Casă din piatră — mansardă cu grinzi albe',
+      'gallery.stoneHouseKitchen': 'Casă din piatră — bucătărie sub acoperișul din lemn',
+      'gallery.receptionCounter': 'Recepție curbată din gips-carton',
+      'gallery.archVillaStairs': 'Vilă cu arcade — scară în spirală',
+      'gallery.archVillaView': 'Vilă cu arcade — cameră cu vedere la mare',
+      'gallery.archVillaArches': 'Vilă cu arcade — arcade din gips-carton'
     }
   };
 
