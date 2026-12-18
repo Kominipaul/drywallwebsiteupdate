@@ -62,9 +62,9 @@
     --paper:      #f7f4ea;
     --soft:       #ece6d3;
 
-    --acid:       #cbb85a;
-    --accent-ink: #636019;
-    --accent-dim: #4b4913;
+    --acid:       #7f9640;
+    --accent-ink: #4d6318;
+    --accent-dim: #3c4d12;
 
     --muted:        #625f52;
     --on-dark:      #f6f3e8;
@@ -351,7 +351,7 @@
     transition: transform .2s var(--ease), box-shadow .2s var(--ease), filter .2s var(--ease);
   }
   .button span { font-size: 1.1rem; line-height: 1; }
-  .button-light { background: var(--acid); color: var(--ink); }
+  .button-light { background: var(--accent-ink); color: #fbfaf3; }
   .button-dark  { background: var(--ink);  color: var(--acid); width: 100%; }
   .button:active { transform: translateY(1px) scale(.995); }
 
@@ -605,8 +605,8 @@
     place-items: center;
     width: 3rem; height: 3rem;
     transform: translate(-50%, -50%);
-    background: var(--acid);
-    color: var(--ink);
+    background: var(--accent-ink);
+    color: #fbfaf3;
     border: 2px solid var(--ink);
     border-radius: 50%;
     font-size: 1.2rem;
@@ -668,14 +668,14 @@
   .text-link span { color: var(--accent-ink); margin-left: .4rem; }
 
   .trust {
-    --eyebrow: var(--accent-dim);
-    background: #e3d9ad;
-    color: var(--ink);
+    --eyebrow: #d6dcbd;
+    background: var(--accent-ink);
+    color: var(--on-dark);
     padding-block: clamp(3.5rem, 8vw, 7rem);
     padding-inline: var(--pad-l) var(--pad-r);
   }
   .trust-grid { display: grid; gap: 1.25rem; margin: 2.5rem 0 3.5rem; }
-  .trust-item { border-left: 2px solid rgb(35 36 26 / .28); padding-left: 1rem; }
+  .trust-item { border-left: 2px solid rgb(255 255 255 / .3); padding-left: 1rem; }
   .trust-item dt {
     font-family: var(--font-display);
     font-size: clamp(2.25rem, 7vw, 4.5rem);
